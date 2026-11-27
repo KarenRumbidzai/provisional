@@ -1,0 +1,2469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pass Your Provisional - Zimbabwe</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 18'%3E%3Crect y='0.000' width='36' height='2.621' fill='%23319208'/%3E%3Crect y='2.571' width='36' height='2.621' fill='%23ffd200'/%3E%3Crect y='5.143' width='36' height='2.621' fill='%23de2010'/%3E%3Crect y='7.714' width='36' height='2.621' fill='%23000'/%3E%3Crect y='10.286' width='36' height='2.621' fill='%23de2010'/%3E%3Crect y='12.857' width='36' height='2.621' fill='%23ffd200'/%3E%3Crect y='15.429' width='36' height='2.621' fill='%23319208'/%3E%3Cpath d='M0 0L15.6 9L0 18Z' fill='%23fff' stroke='%23000' stroke-width='1'/%3E%3Cpolygon fill='%23de2010' points='5.30,5.80 6.03,7.99 8.34,8.01 6.49,9.39 7.18,11.59 5.30,10.25 3.42,11.59 4.11,9.39 2.26,8.01 4.57,7.99'/%3E%3C/svg%3E"
+    />
+    <meta
+      name="description"
+      content="Free practice for the Zimbabwe VID provisional (learner's licence) test: mock tests, road signs, rules of the road and flashcards."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* VOICE: confident, friendly study coach — clear like a road sign, warm like a Zim driving-school tutor
+   IDEA: the Highway Code booklet + the VID test hall, wearing the national flag
+   PICTURE: Zimbabwe's outline filled with the seven flag stripes, a road crossing it, SADC signs standing on it
+   COLOUR and TYPE: white ground, flag green dominant, gold support, red accent, black ink; Overpass (highway-sign lettering)
+   LAYOUT: sticky flag-striped header, hero poster, then app views (signs, rules, test, flashcards, progress) switched by hash */
+      :root {
+        color-scheme: light;
+        --bg: #fff;
+        --ink: #111;
+        --soft: #f4f6f1;
+        --line: #dfe3da;
+        --g: #0f7a3a;
+        --gd: #0a5a2a;
+        --y: #ffd200;
+        --r: #d21034;
+        --k: #111;
+        --mut: #5b6258;
+      }
+      * {
+        box-sizing: border-box;
+        min-width: 0;
+      }
+      html {
+        scroll-padding-top: 80px;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.55 Overpass,
+          system-ui,
+          sans-serif;
+        overflow-x: clip;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.08;
+        text-wrap: balance;
+        margin: 0 0 0.4em;
+      }
+      h1 {
+        font-size: clamp(34px, 5.2vw, 52px);
+        font-weight: 900;
+      }
+      h2 {
+        font-size: clamp(28px, 3.6vw, 38px);
+        font-weight: 900;
+      }
+      h3 {
+        font-size: 19px;
+        font-weight: 800;
+      }
+      p {
+        margin: 0 0 1em;
+        max-width: 68ch;
+      }
+      a {
+        color: var(--gd);
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+      }
+      :focus-visible {
+        outline: 3px solid var(--y);
+        outline-offset: 2px;
+      }
+      .stripes {
+        height: 8px;
+        background: linear-gradient(
+          var(--g) 0 14.28%,
+          var(--y) 0 28.56%,
+          var(--r) 0 42.84%,
+          var(--k) 0 57.12%,
+          var(--r) 0 71.4%,
+          var(--y) 0 85.68%,
+          var(--g) 0
+        );
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+      }
+      .bar {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        flex-wrap: wrap;
+        padding: 10px max(5vw, 16px);
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 900;
+        font-size: 21px;
+        text-decoration: none;
+        color: var(--ink);
+      }
+      .logo svg {
+        width: 34px;
+        height: 34px;
+      }
+      nav {
+        display: flex;
+        gap: 4px;
+        flex-wrap: wrap;
+        margin-left: auto;
+      }
+      nav a {
+        padding: 10px 12px;
+        border-radius: 8px;
+        text-decoration: none;
+        color: var(--ink);
+        font-weight: 600;
+      }
+      nav a[aria-current] {
+        background: var(--g);
+        color: #fff;
+      }
+      .band {
+        padding: clamp(28px, 4vw, 64px) max(5vw, 16px);
+      }
+      .wrap {
+        max-width: 1240px;
+        margin: 0 auto;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 48px;
+        padding: 0 22px;
+        border-radius: 10px;
+        border: 2px solid var(--g);
+        background: var(--g);
+        color: #fff;
+        font-weight: 800;
+        text-decoration: none;
+      }
+      .btn.alt {
+        background: #fff;
+        color: var(--gd);
+      }
+      .btn.y {
+        background: var(--y);
+        border-color: var(--y);
+        color: var(--k);
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        gap: clamp(20px, 4vw, 56px);
+        align-items: center;
+      }
+      .hero .lead {
+        font-size: 18px;
+        color: #333;
+      }
+      .stats {
+        display: flex;
+        gap: 28px;
+        flex-wrap: wrap;
+        margin: 22px 0;
+      }
+      .stats b {
+        display: block;
+        font-size: 34px;
+        font-weight: 900;
+        color: var(--gd);
+        line-height: 1;
+      }
+      .stats span {
+        font-size: 14px;
+        color: var(--mut);
+      }
+      .cta {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .mapfig svg {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .notice {
+        font-size: 13px;
+        color: var(--mut);
+        margin-top: 14px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 16px;
+      }
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 20px;
+        background: #fff;
+      }
+      .card .ic {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 10px;
+      }
+      .green {
+        background: var(--g);
+        color: #fff;
+      }
+      .green p,
+      .green h2 {
+        color: #fff;
+      }
+      .steps {
+        counter-reset: s;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 18px;
+        padding: 0;
+        list-style: none;
+      }
+      .steps li {
+        counter-increment: s;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 18px;
+      }
+      .steps li::before {
+        content: counter(s);
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: var(--y);
+        color: var(--k);
+        font-weight: 900;
+        margin-bottom: 8px;
+      }
+      details {
+        border-bottom: 1px solid var(--line);
+        padding: 14px 0;
+      }
+      summary {
+        font-weight: 800;
+        cursor: pointer;
+        min-height: 28px;
+      }
+      .view {
+        display: none;
+      }
+      .view.on {
+        display: block;
+      }
+      .tabs {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 10px 0 22px;
+      }
+      .tabs button {
+        min-height: 44px;
+        padding: 0 16px;
+        border-radius: 999px;
+        border: 1.5px solid var(--line);
+        background: #fff;
+        font-weight: 700;
+      }
+      .tabs button[aria-pressed="true"] {
+        background: var(--k);
+        color: #fff;
+        border-color: var(--k);
+      }
+      .signs {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+        gap: 14px;
+      }
+      .sign {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 14px;
+        text-align: center;
+        background: #fff;
+      }
+      .sign svg {
+        width: 110px;
+        height: 110px;
+        display: block;
+        margin: 0 auto 8px;
+      }
+      .sign b {
+        display: block;
+        font-size: 15px;
+      }
+      .sign small {
+        display: block;
+        color: var(--mut);
+        font-size: 13.5px;
+        line-height: 1.4;
+        margin-top: 4px;
+      }
+      .lessons {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+        gap: 18px;
+      }
+      .lesson ul {
+        padding-left: 20px;
+        margin: 0;
+      }
+      .lesson li {
+        margin-bottom: 6px;
+      }
+      .src {
+        font-size: 13px;
+        color: var(--mut);
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 15px;
+      }
+      th,
+      td {
+        border-bottom: 1px solid var(--line);
+        padding: 8px 6px;
+        text-align: left;
+      }
+      td.n {
+        text-align: right;
+        white-space: nowrap;
+        font-weight: 800;
+      }
+      .picker {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+        gap: 18px;
+      }
+      .picker .card {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chips button {
+        min-height: 44px;
+        padding: 0 14px;
+        border-radius: 10px;
+        border: 1.5px solid var(--g);
+        background: #fff;
+        color: var(--gd);
+        font-weight: 700;
+      }
+      .exam {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 260px;
+        gap: 24px;
+        align-items: start;
+      }
+      .qbox {
+        border: 2px solid var(--k);
+        border-radius: 16px;
+        padding: clamp(16px, 3vw, 28px);
+        background: #fff;
+      }
+      .qtop {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+        font-weight: 800;
+        margin-bottom: 12px;
+      }
+      .timer {
+        font-variant-numeric: tabular-nums;
+        background: var(--k);
+        color: var(--y);
+        padding: 4px 12px;
+        border-radius: 8px;
+      }
+      .timer.low {
+        background: var(--r);
+        color: #fff;
+      }
+      .qimg {
+        display: flex;
+        justify-content: center;
+        margin: 6px 0 16px;
+      }
+      .qimg svg {
+        width: min(100%, 240px);
+        height: auto;
+      }
+      .qtext {
+        font-size: 20px;
+        font-weight: 800;
+        margin-bottom: 14px;
+      }
+      .opts {
+        display: grid;
+        gap: 10px;
+      }
+      .opt {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        text-align: left;
+        min-height: 52px;
+        padding: 10px 14px;
+        border: 2px solid var(--line);
+        border-radius: 12px;
+        background: #fff;
+        font-size: 16.5px;
+      }
+      .opt i {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: var(--soft);
+        font-style: normal;
+        font-weight: 900;
+      }
+      .opt:disabled {
+        color: inherit;
+        opacity: 1;
+        cursor: default;
+      }
+      .opt[aria-pressed="true"] {
+        border-color: var(--k);
+      }
+      .opt[aria-pressed="true"] i {
+        background: var(--k);
+        color: #fff;
+      }
+      .opt.ok {
+        border-color: var(--g);
+        background: #eaf6ee;
+      }
+      .opt.ok i {
+        background: var(--g);
+        color: #fff;
+      }
+      .opt.bad {
+        border-color: var(--r);
+        background: #fdecef;
+      }
+      .opt.bad i {
+        background: var(--r);
+        color: #fff;
+      }
+      .why {
+        margin-top: 14px;
+        padding: 12px 14px;
+        border-left: 5px solid var(--y);
+        background: #fffbe6;
+        border-radius: 6px;
+      }
+      .qnav {
+        display: flex;
+        gap: 10px;
+        justify-content: space-between;
+        margin-top: 18px;
+        flex-wrap: wrap;
+      }
+      .dots {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 6px;
+      }
+      .dots button {
+        min-height: 40px;
+        border-radius: 8px;
+        border: 1.5px solid var(--line);
+        background: #fff;
+        font-weight: 800;
+      }
+      .dots button.done {
+        background: var(--soft);
+        border-color: #b8c2b0;
+      }
+      .dots button.cur {
+        border-color: var(--k);
+        border-width: 2.5px;
+      }
+      .dots button.ok {
+        background: var(--g);
+        color: #fff;
+        border-color: var(--g);
+      }
+      .dots button.bad {
+        background: var(--r);
+        color: #fff;
+        border-color: var(--r);
+      }
+      .result {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 24px;
+        align-items: center;
+      }
+      .big {
+        font-size: clamp(56px, 9vw, 96px);
+        font-weight: 900;
+        line-height: 1;
+      }
+      .pass {
+        color: var(--g);
+      }
+      .fail {
+        color: var(--r);
+      }
+      .review {
+        margin-top: 24px;
+        display: grid;
+        gap: 12px;
+      }
+      .review .card {
+        padding: 14px 16px;
+      }
+      .meter {
+        height: 14px;
+        border-radius: 7px;
+        background: var(--soft);
+        overflow: hidden;
+      }
+      .meter span {
+        display: block;
+        height: 100%;
+        background: var(--g);
+      }
+      .flash {
+        perspective: 1200px;
+        max-width: 520px;
+        margin: 0 auto;
+      }
+      .fc {
+        position: relative;
+        height: 340px;
+        transition: transform 0.5s;
+        transform-style: preserve-3d;
+        cursor: pointer;
+        border: 0;
+        background: none;
+        width: 100%;
+        padding: 0;
+      }
+      .fc.flip {
+        transform: rotateY(180deg);
+      }
+      .face {
+        position: absolute;
+        inset: 0;
+        backface-visibility: hidden;
+        border: 2px solid var(--k);
+        border-radius: 18px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        text-align: center;
+        background: #fff;
+        font-size: 19px;
+        font-weight: 700;
+      }
+      .face svg {
+        width: 150px;
+        height: 150px;
+      }
+      .back {
+        transform: rotateY(180deg);
+        background: #f2f9f4;
+        border-color: var(--g);
+      }
+      .back small {
+        font-weight: 400;
+        font-size: 15px;
+        color: #333;
+        margin-top: 8px;
+      }
+      .fcnav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 16px;
+        gap: 10px;
+      }
+      .prog {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+        gap: 18px;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 9em minmax(0, 1fr) 3.5em;
+        gap: 10px;
+        align-items: center;
+        margin: 8px 0;
+        font-size: 15px;
+      }
+      footer {
+        background: var(--k);
+        color: #e9e9e9;
+        font-size: 14px;
+      }
+      footer a {
+        color: var(--y);
+      }
+      footer .proud {
+        margin: 6px 0 0;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--y);
+      }
+      footer .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 12px;
+      }
+      footer .contact .btn {
+        min-height: 44px;
+        padding: 0 18px;
+      }
+      footer .btn.wa {
+        background: var(--g);
+        border-color: var(--g);
+        color: #fff;
+      }
+      footer .btn.ghost {
+        background: transparent;
+        border-color: #e9e9e9;
+        color: #e9e9e9;
+      }
+      footer .btn:hover,
+      footer .btn:focus-visible {
+        filter: brightness(1.1);
+        text-decoration: underline;
+      }
+      footer .contact-info {
+        margin: 8px 0 0;
+        font-size: 13px;
+        color: #bdbdbd;
+      }
+      footer .credit {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px 18px;
+        padding: 14px 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+        text-align: center;
+      }
+      footer .cols {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 24px;
+      }
+      @media (max-width: 860px) {
+        .exam {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .hero {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .mapfig {
+          max-width: 520px;
+        }
+      }
+      @media (max-width: 600px) {
+        nav {
+          margin-left: 0;
+          width: 100%;
+        }
+        nav a {
+          padding: 8px 9px;
+          font-size: 15px;
+        }
+        .result {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .row {
+          grid-template-columns: 7em minmax(0, 1fr) 3em;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .fc {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="stripes"></div>
+      <div class="bar">
+        <a class="logo" href="#home" aria-label="Pass Your Provisional home"
+          ><svg viewBox="0 0 100 100" aria-hidden="true">
+            <polygon
+              points="31,4 69,4 96,31 96,69 69,96 31,96 4,69 4,31"
+              fill="#d21034"
+            />
+            <polygon
+              points="33,10 67,10 90,33 90,67 67,90 33,90 10,67 10,33"
+              fill="none"
+              stroke="#fff"
+              stroke-width="4"
+            />
+            <text
+              x="50"
+              y="62"
+              text-anchor="middle"
+              font-family="Overpass,sans-serif"
+              font-weight="900"
+              font-size="34"
+              fill="#fff"
+            >
+              L
+            </text></svg
+          >Pass Your Provisional</a
+        >
+        <nav id="nav">
+          <a href="#home">Home</a><a href="#signs">Road signs</a
+          ><a href="#rules">Rules</a><a href="#test">Practice test</a
+          ><a href="#flashcards">Flashcards</a
+          ><a href="#progress">My progress</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section class="view" id="v-home">
+        <div class="band">
+          <div class="wrap hero">
+            <div>
+              <h1>Pass your provisional the first time</h1>
+              <p class="lead">
+                Free practice for Zimbabwe's VID learner's licence test. Timed
+                mock tests in the real format, SADC road signs, car diagrams and
+                the rules of the road, all in your browser. No app, no account.
+              </p>
+              <div class="stats">
+                <div><b>25</b><span>questions per test</span></div>
+                <div><b>8:00</b><span>minute timer</span></div>
+                <div><b>22</b><span>correct to pass</span></div>
+              </div>
+              <div class="cta">
+                <a class="btn" href="#test" data-start="mock"
+                  >Start a mock test</a
+                ><a class="btn alt" href="#signs">Learn road signs</a>
+              </div>
+              <p class="notice">
+                Independent study aid. Not affiliated with the VID, the Traffic
+                Safety Council of Zimbabwe or the Ministry of Transport.
+              </p>
+            </div>
+            <div class="mapfig" id="heroMap"></div>
+          </div>
+        </div>
+
+        <div class="band" style="background: var(--soft)">
+          <div class="wrap">
+            <h2>Everything the test covers</h2>
+            <p>
+              The VID computer draws 25 random questions from a bank of over
+              1,000. Practise across every area so nothing surprises you.
+            </p>
+            <div class="grid" id="features"></div>
+          </div>
+        </div>
+
+        <div class="band green">
+          <div class="wrap">
+            <h2>How it works</h2>
+            <ol class="steps">
+              <li>
+                <b>Learn the signs.</b> Tap through warning, regulatory and
+                information signs.
+              </li>
+              <li>
+                <b>Read the rules.</b> Short lessons on right of way, speed
+                limits and licensing.
+              </li>
+              <li>
+                <b>Drill by topic.</b> Ten-question quizzes with an explanation
+                after every answer.
+              </li>
+              <li>
+                <b>Sit a mock test.</b> 25 questions, 8 minutes, pass mark 22,
+                marked instantly.
+              </li>
+              <li>
+                <b>Book VID when ready.</b> Aim for three mock passes in a row
+                before test day.
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="band">
+          <div class="wrap">
+            <h2>Questions people ask</h2>
+            <details>
+              <summary>What does the real test look like?</summary>
+              <p>
+                The Electronic Learner's Licence Test is 25 multiple-choice
+                questions on a computer at a VID depot. The Herald reported that
+                candidates get eight minutes, including reading the
+                instructions, and that you need 22 out of 25. Results are marked
+                as soon as you finish.
+              </p>
+            </details>
+            <details>
+              <summary>How much does the test cost?</summary>
+              <p>
+                Reports put it at US$20 per sitting. Fees change, so confirm the
+                current fee at your VID depot before you go.
+              </p>
+            </details>
+            <details>
+              <summary>How old must I be?</summary>
+              <p>
+                The Road Traffic (Licensing of Drivers) Regulations, 2023 say no
+                learner's licence may be issued to anyone under 16, for any
+                class of vehicle. Some vehicle codes have higher minimum ages.
+              </p>
+            </details>
+            <details>
+              <summary>How long is a learner's licence valid?</summary>
+              <p>
+                12 months from the date of issue, under section 4 of the 2023
+                licensing regulations (SI 119 of 2023).
+              </p>
+            </details>
+            <details>
+              <summary>Are these the official VID questions?</summary>
+              <p>
+                No. The VID question bank isn't public. Every question here is
+                written from the Road Traffic Act, its regulations, the SADC
+                road signs Zimbabwe adopted, and Traffic Safety Council
+                guidance, with the source shown under each answer.
+              </p>
+            </details>
+            <details>
+              <summary>Does it work offline?</summary>
+              <p>
+                Once the page has loaded, tests, signs and flashcards run
+                without data. Your progress is saved on this device only.
+              </p>
+            </details>
+            <details>
+              <summary>Is the Highway Code booklet still worth buying?</summary>
+              <p>
+                Yes. The Traffic Safety Council's Highway Code is the official
+                study text and the VID test is based on it. Use this site to
+                practise, and the booklet to check details.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIGNS -->
+      <section class="view" id="v-signs">
+        <div class="band">
+          <div class="wrap">
+            <h2>Road signs</h2>
+            <p>
+              Zimbabwe adopted the SADC Road Traffic Signs Manual in 2016 (SI 41
+              of 2016), and the Traffic Safety Council set 31 December 2025 as
+              the date for old non-SADC signs to go. Shape and colour tell you
+              the sign's job before you read it.
+            </p>
+            <div class="tabs" id="signTabs"></div>
+            <div class="signs" id="signGrid"></div>
+            <p class="src" style="margin-top: 18px">
+              Signs drawn to SADC RTSM shape and colour conventions for study.
+              Compare them with the illustrations in your Highway Code booklet.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- RULES -->
+      <section class="view" id="v-rules">
+        <div class="band">
+          <div class="wrap">
+            <h2>Rules of the road</h2>
+            <p>
+              Short lessons on what the test asks most. Each lesson lists its
+              source.
+            </p>
+            <div class="lessons" id="lessons"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEST -->
+      <section class="view" id="v-test">
+        <div class="band"><div class="wrap" id="testRoot"></div></div>
+      </section>
+
+      <!-- FLASHCARDS -->
+      <section class="view" id="v-flashcards">
+        <div class="band">
+          <div class="wrap">
+            <h2>Flashcards</h2>
+            <p>Tap the card to flip it. Use the arrow keys on a keyboard.</p>
+            <div class="tabs" id="fcTabs"></div>
+            <div class="flash">
+              <button class="fc" id="fc" aria-label="Flip card">
+                <div class="face" id="fcF"></div>
+                <div class="face back" id="fcB"></div>
+              </button>
+              <div class="fcnav">
+                <button class="btn alt" id="fcPrev">Previous</button
+                ><span id="fcCount"></span
+                ><button class="btn" id="fcNext">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROGRESS -->
+      <section class="view" id="v-progress">
+        <div class="band"><div class="wrap" id="progRoot"></div></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="stripes"></div>
+      <div class="band">
+        <div class="wrap cols">
+          <div>
+            <b style="font-size: 20px">Pass Your Provisional</b>
+            <p>Free provisional test practice for Zimbabwe. Built in Harare.</p>
+            <div id="footMap" style="width: 90px"></div>
+            <p class="proud">Proudly Zimbabwean</p>
+          </div>
+          <div>
+            <b>Sources</b>
+            <ul id="srcList" style="padding-left: 18px; margin: 8px 0"></ul>
+          </div>
+          <div>
+            <b>Please note</b>
+            <p>
+              An independent study aid, not an official VID product. Laws and
+              fees change: check the current Highway Code and your VID depot.
+              Found an error? Tell us so we can fix it.
+            </p>
+            <div class="contact">
+              <a class="btn y" href="tel:+263774974660" aria-label="Call us on +263 77 497 4660">Call us</a>
+              <a class="btn wa" href="https://wa.me/263774974660" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">WhatsApp</a>
+              <a class="btn ghost" href="mailto:rmufandaedza@gmail.com?subject=Pass%20Your%20Provisional%20feedback" aria-label="Email rmufandaedza@gmail.com">Email us</a>
+            </div>
+            <p class="contact-info">+263 77 497 4660 &middot; rmufandaedza@gmail.com</p>
+          </div>
+        </div>
+      </div>
+      <div class="credit">
+        Designed and developed by
+        <a href="https://github.com/KarenRumbidzai/">Karen Rumbie</a>
+        <span class="follow">
+          Follow me:
+          <a
+            href="https://www.linkedin.com/in/karenrumbie/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          &middot;
+          <a
+            href="https://karenrumbidzai.github.io/"
+            target="_blank"
+            rel="noopener"
+            >Blog</a
+          >
+        </span>
+      </div>
+    </footer>
+
+    <script>
+      {
+        const ZIM =
+          "M154.6,180L152.3,178.4L149.3,177.4L145.3,177L140.1,177.2L133.9,178L127.1,177L119.8,174.1L113.8,173L106.6,174.3L106.2,174.3L105.1,173.3L103.1,171.2L99.8,170.8L98.9,170.3L98.2,169.6L97.6,168.5L97.5,167.5L98,163.9L97.7,163.6L96.8,163.1L95.1,162.7L90.8,161.2L85.3,159.6L76.5,158L73.1,157.5L72.3,157L71.3,155.7L69.6,151.7L68,149.1L64.2,145L63.6,143.8L63.8,140.5L64.1,138L64.5,135.8L64.3,133.7L64.2,131.1L64.4,129.4L63.9,128.7L62.5,128.2L58.6,127.9L53.8,128L53.7,125.4L53.3,121.4L52.4,119.1L51.3,117.9L49.1,116.6L44.7,114.9L38.7,112.3L33.5,108.4L27.7,103.7L25.8,102.8L23.7,98.3L20.4,90.7L20.6,88.1L20.1,86.9L16.9,83.1L16.2,81.1L15.6,79.2L10.5,73.6L8.8,71.2L7.4,68.2L6.2,65.7L5,64.7L3.6,63.1L2.6,61.1L2.1,59.7L2.5,57.8L3,56.5L7.8,57.9L10.5,58L12.6,57.3L15.1,58.2L18.2,60.7L21.6,61.2L25.1,59.6L30,60.1L36.2,62.6L41.2,63.1L47.3,60.9L52.7,54.8L57.8,49.1L62.8,42.5L65.9,37.2L70.2,32.8L76.1,29.5L82,26.7L91,23.3L92.9,20.4L93.5,17.4L93.5,13.1L93.9,10.3L94.9,9L96.4,8L98.4,6.8L104.3,3.5L109.3,1.4L115.5,0L122.1,0L128.5,0L132.2,0L132.2,4.1L132.5,8.8L133.2,9.2L138.1,9.3L145.9,9.7L153.3,10L158.1,13.3L159.8,14L164.7,14.9L171.1,20.6L178.7,21.1L183.9,22.9L188.6,24.8L191.2,27.1L192.9,27.6L195.3,27.8L196.4,28L196.2,29.7L194.6,32.5L194.8,36.6L197,42.2L197.3,47.1L196.5,55.8L196.6,64.2L196.8,67.2L197.2,69.1L197.6,70.2L197.5,71.5L196.3,75L195.3,78.7L195.2,80.2L194.8,81.3L194.1,82.2L190.7,83.9L190.2,85L190.2,86.9L190.6,88.5L191.8,89.1L193.4,90.1L193.9,91.3L193.9,92.5L193.5,94.9L192.1,98.8L193.5,103.4L195,106.3L197,109.7L197.9,111.8L197.8,113.3L197.5,114.7L194.5,121L192.2,124.8L189.5,129L185.9,131.6L184.9,132.9L184.6,134.3L184.7,137.4L184.6,140.7L181.5,145.7L183.4,150L183,150.5L181.9,151.1L177.4,155.9L173,160.9L169.7,164.5L165.9,168.6L161.8,173.3L158.2,177.2Z";
+        const C = {
+          g: "#0f7a3a",
+          y: "#ffd200",
+          r: "#d21034",
+          k: "#111",
+          w: "#fff",
+          b: "#1d4fa0",
+        };
+        const esc = (s) =>
+          String(s).replace(
+            /[&<>"']/g,
+            (c) =>
+              ({
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#39;",
+              })[c],
+          );
+
+        /* ---------- Sources ---------- */
+        const SRC = {
+          herald_speed: {
+            t: "The Herald: How to interpret speed signs",
+            u: "https://www.heraldonline.co.zw/how-to-interpret-speed-signs/",
+          },
+          wiki_speed: {
+            t: "Wikipedia: Speed limits in Zimbabwe",
+            u: "https://en.wikipedia.org/wiki/Speed_limits_in_Zimbabwe",
+          },
+          herald_test: {
+            t: "The Herald: 22 out of 25 needed for a learner's licence",
+            u: "https://www.heraldonline.co.zw/tamiranashe-womens-college-transforms-art-of-driving/",
+          },
+          herald_8min: {
+            t: "The Herald: 25 questions in eight minutes",
+            u: "https://www.heraldonline.co.zw/tscz-asked-to-justify-price/",
+          },
+          si119: {
+            t: "SI 119 of 2023, Road Traffic (Licensing of Drivers) Regulations",
+            u: "https://news.pindula.co.zw/wp-content/uploads/2023/06/S.I.-119-of-2023-Road-Traffic-Licensing-of-Drivers-Regulations-2023-nom.pdf",
+          },
+          fourway: {
+            t: "The Herald: Zim to align road rules with SADC (four-way stops)",
+            u: "https://www.herald.co.zw/zim-to-align-road-rules-with-sadc/",
+          },
+          indep4: {
+            t: "Zimbabwe Independent: Case for 4-way stops",
+            u: "https://theindependent.co.zw/opinion/article/200039192/case-for-4-way-stops-at-intersections",
+          },
+          sadc: {
+            t: "Chronicle: SI 41 of 2016 adopts SADC road signs",
+            u: "https://www.pressreader.com/zimbabwe/chronicle-zimbabwe/20170918/281479276589213",
+          },
+          newcode: {
+            t: "The Herald: Government launches new Highway Code",
+            u: "https://www.herald.co.zw/?p=296873",
+          },
+          bac: {
+            t: "The Herald: legal alcohol limit is 80 mg per 100 ml",
+            u: "https://www.heraldonline.co.zw/driver-caught-with-alcohol-level-that-can-induce-death/",
+          },
+          si129: {
+            t: "The Herald: SI 129 of 2015 equipment rules",
+            u: "https://www.heraldonline.co.zw/govt-enforces-new-traffic-regulations/",
+          },
+          tri: {
+            t: "CFU: two warning triangles, plus two per trailer",
+            u: "https://bulawayo24.com/index-id-opinion-sc-columnist-byo-111640.html",
+          },
+          sadcrtsm: {
+            t: "SADC Road Traffic Signs Manual (3rd ed., 2012)",
+            u: "https://en.wikipedia.org/wiki/Road_signs_in_the_Southern_African_Development_Community",
+          },
+          oep: {
+            t: "Open Exam Prep: ZW learner licence theory notes",
+            u: "https://open-exam-prep.com/practice/zw-zimtis-learner-licence-theory",
+          },
+        };
+        const srcLink = (k) =>
+          SRC[k]
+            ? `<a href="${SRC[k].u}" target="_blank" rel="noopener">${esc(SRC[k].t)}</a>`
+            : "";
+
+        /* ---------- Sign drawings (SADC conventions) ---------- */
+        const svg = (inner, vb = "0 0 100 100") =>
+          `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${inner}</svg>`;
+        const oct = (cx, cy, r) => {
+          let p = [];
+          for (let i = 0; i < 8; i++) {
+            const a = Math.PI / 8 + (i * Math.PI) / 4;
+            p.push(
+              (cx + r * Math.cos(a)).toFixed(1) +
+                "," +
+                (cy + r * Math.sin(a)).toFixed(1),
+            );
+          }
+          return p.join(" ");
+        };
+        const stopSign = (cx = 50, cy = 50, r = 47) =>
+          `<polygon points="${oct(cx, cy, r)}" fill="${C.r}"/><polygon points="${oct(cx, cy, r * 0.88)}" fill="none" stroke="#fff" stroke-width="${r * 0.06}"/><text x="${cx}" y="${cy + r * 0.22}" text-anchor="middle" font-family="Overpass,Arial,sans-serif" font-weight="900" font-size="${r * 0.6}" fill="#fff">STOP</text>`;
+        const warn = (s) =>
+          svg(
+            `<path d="M50 5 L96 88 Q97 92 92 92 L8 92 Q3 92 4 88 Z" fill="${C.r}"/><path d="M50 21 L83 82 L17 82 Z" fill="#fff"/><g fill="${C.k}" stroke="${C.k}">${s}</g>`,
+          );
+        const ring = (s, bar) =>
+          svg(
+            `<circle cx="50" cy="50" r="47" fill="${C.r}"/><circle cx="50" cy="50" r="38" fill="#fff"/>${s}${bar ? `<line x1="23" y1="23" x2="77" y2="77" stroke="${C.r}" stroke-width="9"/>` : ""}`,
+          );
+        const blue = (s) =>
+          svg(
+            `<rect x="4" y="4" width="92" height="92" rx="10" fill="${C.b}"/>${s}`,
+          );
+        const person = (x, y, s = 1) =>
+          `<g transform="translate(${x} ${y}) scale(${s})" stroke-linecap="round" fill="none" stroke-width="4"><circle cx="0" cy="-16" r="4" fill="${C.k}" stroke="none"/><path d="M0 -10 L-1 4 M-1 4 L-7 16 M-1 4 L6 15 M0 -6 L-8 1 M0 -6 L8 -1"/></g>`;
+        const SV = {
+          stop: svg(stopSign()),
+          fourway: svg(
+            stopSign(50, 47, 44) +
+              `<rect x="14" y="96" width="72" height="30" rx="4" fill="#fff" stroke="${C.k}" stroke-width="3"/><text x="50" y="119" text-anchor="middle" font-family="Overpass,Arial,sans-serif" font-weight="900" font-size="20" fill="${C.k}">4-WAY</text>`,
+            "0 0 100 130",
+          ),
+          yield: svg(
+            `<path d="M5 10 L95 10 L50 92 Z" fill="${C.r}" stroke="${C.r}" stroke-width="6" stroke-linejoin="round"/><path d="M24 21 L76 21 L50 70 Z" fill="#fff"/>`,
+          ),
+          noentry: svg(
+            `<circle cx="50" cy="50" r="47" fill="${C.r}"/><rect x="18" y="41" width="64" height="18" fill="#fff"/>`,
+          ),
+          s60: ring(
+            `<text x="50" y="64" text-anchor="middle" font-family="Overpass,Arial,sans-serif" font-weight="900" font-size="40" fill="${C.k}">60</text>`,
+          ),
+          s120: ring(
+            `<text x="50" y="62" text-anchor="middle" font-family="Overpass,Arial,sans-serif" font-weight="900" font-size="32" fill="${C.k}">120</text>`,
+          ),
+          nouturn: ring(
+            `<path d="M60 74 L60 44 A12 12 0 0 0 36 44 L36 60" fill="none" stroke="${C.k}" stroke-width="7"/><path d="M26 56 L36 72 L46 56 Z" fill="${C.k}"/>`,
+            true,
+          ),
+          crossroads: warn(
+            `<rect x="46" y="40" width="8" height="38" stroke="none"/><rect x="31" y="55" width="38" height="8" stroke="none"/>`,
+          ),
+          tjunction: warn(
+            `<rect x="31" y="46" width="38" height="8" stroke="none"/><rect x="46" y="46" width="8" height="32" stroke="none"/>`,
+          ),
+          roundabout: warn(
+            `<circle cx="50" cy="61" r="11" fill="none" stroke-width="5"/><path d="M57 43 L66 49 L56 54 Z M33 66 L36 55 L43 63 Z M60 74 L50 77 L55 68 Z" stroke="none"/>`,
+          ),
+          signals: warn(
+            `<rect x="41" y="35" width="18" height="44" rx="4" stroke="none"/><circle cx="50" cy="44" r="5" fill="${C.r}" stroke="none"/><circle cx="50" cy="57" r="5" fill="${C.y}" stroke="none"/><circle cx="50" cy="70" r="5" fill="#1aa64a" stroke="none"/>`,
+          ),
+          pedestrian: warn(person(50, 66, 1.15)),
+          children: warn(person(42, 68, 1) + person(60, 70, 0.8)),
+          cattle: warn(
+            `<path d="M30 58 Q30 52 37 52 L60 52 Q63 47 67 47 L71 47 Q74 49 73 53 L72 59 Q71 63 66 62 L64 62 L64 74 L60 74 L59 64 L41 64 L40 74 L36 74 L35 63 Q30 63 30 58 Z" stroke="none"/><path d="M66 47 L64 42 M71 47 L74 42" fill="none" stroke-width="2.5"/>`,
+          ),
+          curve: warn(
+            `<path d="M43 79 L43 60 Q43 47 56 47 L56 41 L67 51 L56 61 L56 55 Q51 55 51 61 L51 79 Z" stroke="none"/>`,
+          ),
+          narrows: warn(
+            `<path d="M37 79 L37 63 L44 50 L44 39 M63 79 L63 63 L56 50 L56 39" fill="none" stroke-width="6"/>`,
+          ),
+          stopahead: warn(
+            `<g transform="translate(32 42) scale(.36)" stroke="none">${stopSign(50, 50, 47)}</g>`,
+          ),
+          hospital: blue(
+            `<text x="50" y="72" text-anchor="middle" font-family="Overpass,Arial,sans-serif" font-weight="900" font-size="62" fill="#fff">H</text>`,
+          ),
+          parking: blue(
+            `<text x="50" y="73" text-anchor="middle" font-family="Overpass,Arial,sans-serif" font-weight="900" font-size="64" fill="#fff">P</text>`,
+          ),
+          robot: svg(
+            `<rect x="32" y="4" width="36" height="92" rx="8" fill="${C.k}"/><circle cx="50" cy="22" r="11" fill="${C.r}"/><circle cx="50" cy="50" r="11" fill="${C.y}"/><circle cx="50" cy="78" r="11" fill="#1aa64a"/>`,
+          ),
+        };
+        const SIGNLIB = [
+          {
+            k: "stop",
+            cat: "Regulatory",
+            n: "Stop",
+            m: "Stop completely at the stop line. Go only when it is safe and you won't obstruct anyone.",
+          },
+          {
+            k: "fourway",
+            cat: "Regulatory",
+            n: "Four-way stop",
+            m: "Every approach must stop. The first vehicle to stop is the first to go.",
+          },
+          {
+            k: "yield",
+            cat: "Regulatory",
+            n: "Yield",
+            m: "Give way to traffic on the road you are entering. Stop only if you have to.",
+          },
+          {
+            k: "noentry",
+            cat: "Regulatory",
+            n: "No entry",
+            m: "Vehicles may not enter, usually the wrong end of a one-way road.",
+          },
+          {
+            k: "s60",
+            cat: "Regulatory",
+            n: "Speed limit 60",
+            m: "Maximum speed is 60 km/h from this sign until another limit applies.",
+          },
+          {
+            k: "s120",
+            cat: "Regulatory",
+            n: "Speed limit 120",
+            m: "Maximum 120 km/h. Buses, heavy vehicles and tractors keep their lower limits.",
+          },
+          {
+            k: "nouturn",
+            cat: "Regulatory",
+            n: "No U-turn",
+            m: "You may not turn to go back the way you came.",
+          },
+          {
+            k: "crossroads",
+            cat: "Warning",
+            n: "Crossroads ahead",
+            m: "A road crosses yours ahead. Slow down and watch for side traffic.",
+          },
+          {
+            k: "tjunction",
+            cat: "Warning",
+            n: "T-junction ahead",
+            m: "Your road ends ahead at a road running across it.",
+          },
+          {
+            k: "roundabout",
+            cat: "Warning",
+            n: "Roundabout ahead",
+            m: "Slow down. Give way to traffic already in the circle, coming from your right.",
+          },
+          {
+            k: "signals",
+            cat: "Warning",
+            n: "Traffic signals ahead",
+            m: "Robots ahead. Be ready to stop.",
+          },
+          {
+            k: "stopahead",
+            cat: "Warning",
+            n: "Stop sign ahead",
+            m: "A stop sign is ahead, often hidden by a bend or rise. Prepare to stop.",
+          },
+          {
+            k: "pedestrian",
+            cat: "Warning",
+            n: "Pedestrians ahead",
+            m: "People may be crossing ahead. Slow down and be ready to stop.",
+          },
+          {
+            k: "children",
+            cat: "Warning",
+            n: "Children ahead",
+            m: "A school or playground is near. Watch for children running out.",
+          },
+          {
+            k: "cattle",
+            cat: "Warning",
+            n: "Domestic animals",
+            m: "Cattle or other farm animals may be on the road.",
+          },
+          {
+            k: "curve",
+            cat: "Warning",
+            n: "Sharp curve right",
+            m: "The road bends sharply to the right. Slow down before the bend.",
+          },
+          {
+            k: "narrows",
+            cat: "Warning",
+            n: "Road narrows",
+            m: "The road gets narrower ahead. Watch for oncoming traffic.",
+          },
+          {
+            k: "hospital",
+            cat: "Information",
+            n: "Hospital",
+            m: "A hospital is near. Drive quietly and watch for ambulances.",
+          },
+          {
+            k: "parking",
+            cat: "Information",
+            n: "Parking",
+            m: "Parking is allowed or available here.",
+          },
+          {
+            k: "robot",
+            cat: "Traffic signals",
+            n: "Robot (traffic light)",
+            m: "Red: stop. Green: go if the way is clear. Amber: stop, unless you are so close that stopping would be unsafe.",
+          },
+        ];
+
+        /* ---------- Car diagrams (left-hand traffic) ---------- */
+        const car = (x, y, rot, l, col) =>
+          `<g transform="translate(${x} ${y}) rotate(${rot}) scale(1.3)"><rect x="-10" y="-17" width="20" height="34" rx="5" fill="${col}" stroke="#111" stroke-width="1.5"/><rect x="-7" y="-11" width="14" height="7" rx="2" fill="#cfe6ff"/><path d="M0 -30 L-6 -22 L6 -22 Z" fill="#111"/></g><circle cx="${x}" cy="${y}" r="9" fill="#fff" stroke="#111"/><text x="${x}" y="${y + 4.5}" text-anchor="middle" font-family="Overpass,Arial" font-weight="900" font-size="13" fill="#111">${l}</text>`;
+        const road = (tee) =>
+          `<rect width="240" height="240" fill="#e3ecd8"/><rect x="0" y="80" width="240" height="80" fill="#8b8f8c"/><rect x="80" y="${tee ? 80 : 0}" width="80" height="${tee ? 160 : 240}" fill="#8b8f8c"/><g stroke="#fff" stroke-width="2" stroke-dasharray="10 8"><line x1="0" y1="120" x2="78" y2="120"/><line x1="162" y1="120" x2="240" y2="120"/>${tee ? "" : '<line x1="120" y1="0" x2="120" y2="78"/>'}<line x1="120" y1="162" x2="120" y2="240"/></g>`;
+        const stopLines = `<g fill="#fff"><rect x="80" y="162" width="40" height="5"/><rect x="163" y="120" width="5" height="40"/><rect x="120" y="73" width="40" height="5"/><rect x="72" y="80" width="5" height="40"/></g><g transform="translate(58 166) scale(.16)">${stopSign()}</g><g transform="translate(166 166) scale(.16)">${stopSign()}</g><g transform="translate(166 58) scale(.16)">${stopSign()}</g><g transform="translate(58 58) scale(.16)">${stopSign()}</g>`;
+        const DG = {
+          cross3: svg(
+            road() +
+              car(100, 195, 0, "A", "#ffd200") +
+              car(195, 140, -90, "B", "#e8f0ff") +
+              car(140, 45, 180, "C", "#ffb3c0"),
+            "0 0 240 240",
+          ),
+          four2: svg(
+            road() +
+              stopLines +
+              car(100, 192, 0, "A", "#ffd200") +
+              car(192, 140, -90, "B", "#e8f0ff"),
+            "0 0 240 240",
+          ),
+          tee2: svg(
+            road(true) +
+              car(100, 195, 0, "A", "#ffd200") +
+              car(195, 140, -90, "B", "#e8f0ff"),
+            "0 0 240 240",
+          ),
+        };
+
+        /* ---------- Question bank ---------- */
+        const CATS = [
+          "Road signs",
+          "Right of way",
+          "Speed limits",
+          "Overtaking & lanes",
+          "Licensing & law",
+          "Car diagrams",
+        ];
+        const Q = [
+          // Road signs
+          {
+            c: 0,
+            img: "stop",
+            q: "What must you do at this sign?",
+            o: [
+              "Stop completely at the line, then go when it is safe",
+              "Slow down and go if nothing is coming",
+              "Stop only if traffic is approaching",
+              "Hoot and proceed",
+            ],
+            a: 0,
+            w: "A stop sign always means a full stop, even when the road looks empty.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "yield",
+            q: "This sign means:",
+            o: [
+              "Give way to traffic on the road you are entering",
+              "You have right of way",
+              "Stop for at least three seconds",
+              "Road works ahead",
+            ],
+            a: 0,
+            w: "Yield means give way. You stop only if you must, unlike a stop sign.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "fourway",
+            q: "At this sign, who goes first?",
+            o: [
+              "The vehicle that stopped first",
+              "The biggest vehicle",
+              "The vehicle on the left",
+              "Whoever hoots first",
+            ],
+            a: 0,
+            w: "At a four-way stop all vehicles stop, and the first to arrive is the first to proceed.",
+            s: "fourway",
+          },
+          {
+            c: 0,
+            img: "noentry",
+            q: "This sign means:",
+            o: [
+              "No entry for vehicles",
+              "Road closed for repairs ahead",
+              "One-way road, enter here",
+              "No parking",
+            ],
+            a: 0,
+            w: "A red disc with a white bar prohibits entry, typically at the exit end of a one-way road.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "s60",
+            q: "This sign tells you:",
+            o: [
+              "The maximum speed is 60 km/h",
+              "The minimum speed is 60 km/h",
+              "The recommended speed is 60 km/h",
+              "60 metres to the next junction",
+            ],
+            a: 0,
+            w: "A red ring with a number sets a maximum speed limit.",
+            s: "herald_speed",
+          },
+          {
+            c: 0,
+            img: "nouturn",
+            q: "This sign means:",
+            o: [
+              "U-turns are not allowed",
+              "Sharp bend ahead",
+              "Turn back, road closed",
+              "Roundabout ahead",
+            ],
+            a: 0,
+            w: "A red ring with a red diagonal bar prohibits the action shown.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "roundabout",
+            q: "What does this sign warn you about?",
+            o: [
+              "A roundabout ahead",
+              "A U-turn area",
+              "A one-way system",
+              "A traffic circle where you have right of way",
+            ],
+            a: 0,
+            w: "A red-bordered triangle is a danger warning sign. This one shows a roundabout ahead.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "signals",
+            q: "This sign warns of:",
+            o: [
+              "Traffic signals (robots) ahead",
+              "A railway crossing ahead",
+              "A police roadblock ahead",
+              "A pedestrian crossing ahead",
+            ],
+            a: 0,
+            w: "It warns of robots ahead, so be ready to stop.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "crossroads",
+            q: "What does this sign warn you about?",
+            o: [
+              "Crossroads ahead",
+              "A hospital ahead",
+              "A church ahead",
+              "No through road",
+            ],
+            a: 0,
+            w: "The cross symbol inside a warning triangle shows a crossroads ahead.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "tjunction",
+            q: "This sign warns that:",
+            o: [
+              "Your road ends at a T-junction ahead",
+              "A side road joins from the left",
+              "The road is a dead end",
+              "There is a toll gate ahead",
+            ],
+            a: 0,
+            w: "The T symbol means your road ends at a road running across it.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "children",
+            q: "This sign warns of:",
+            o: [
+              "Children, usually near a school",
+              "A pedestrian-only street",
+              "A bus stop",
+              "A market",
+            ],
+            a: 0,
+            w: "It warns that children may be near the road. Slow down.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "cattle",
+            q: "This sign warns of:",
+            o: [
+              "Domestic animals such as cattle on the road",
+              "A game reserve",
+              "An abattoir",
+              "A farm stall",
+            ],
+            a: 0,
+            w: "Farm animals may stray onto the road.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "stopahead",
+            q: "This sign means:",
+            o: [
+              "A stop sign is ahead, so prepare to stop",
+              "Stop here",
+              "Police stop ahead",
+              "Bus stop ahead",
+            ],
+            a: 0,
+            w: "Inside a warning triangle, the stop symbol warns that a stop sign is coming.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "hospital",
+            q: "This blue sign shows:",
+            o: ["A hospital", "A hotel", "A helipad", "A hall"],
+            a: 0,
+            w: "Blue rectangular signs give information. H indicates a hospital.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            q: "Signs shaped as a triangle with a red border are:",
+            o: [
+              "Danger warning signs",
+              "Regulatory signs",
+              "Information signs",
+              "Temporary signs only",
+            ],
+            a: 0,
+            w: "Triangles warn of danger ahead. Circles mostly regulate, and rectangles inform.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "robot",
+            q: "At a robot the amber light comes on. You should:",
+            o: [
+              "Stop, unless you are so close that stopping would be unsafe",
+              "Speed up to clear the junction",
+              "Get ready to go",
+              "Hoot to warn others",
+            ],
+            a: 0,
+            w: "Amber means stop. Only continue if you are too close to stop safely.",
+            s: "sadcrtsm",
+          },
+          {
+            c: 0,
+            img: "robot",
+            q: "What follows the green light at a robot?",
+            o: ["Amber", "Red", "Red and amber together", "Flashing green"],
+            a: 0,
+            w: "Robots run green, amber, red, then back to green.",
+            s: "sadcrtsm",
+          },
+          // Right of way
+          {
+            c: 1,
+            q: "At an uncontrolled crossroads, you must give way to:",
+            o: [
+              "Traffic approaching from your right",
+              "Traffic approaching from your left",
+              "Traffic on the wider road only",
+              "Nobody, if you arrived first",
+            ],
+            a: 0,
+            w: "Where there are no signs or robots, give way to vehicles coming from your right.",
+            s: "oep",
+          },
+          {
+            c: 1,
+            q: "At an uncontrolled T-junction, who has right of way?",
+            o: [
+              "Traffic on the through road",
+              "Traffic on the terminating road",
+              "The vehicle turning right",
+              "The larger vehicle",
+            ],
+            a: 0,
+            w: "The road that ends (the stem of the T) gives way to the through road.",
+            s: "oep",
+          },
+          {
+            c: 1,
+            q: "At a roundabout you must give way to:",
+            o: [
+              "Traffic already in the circle, approaching from your right",
+              "Traffic entering from your left",
+              "Nobody once you have entered",
+              "Pedestrians only",
+            ],
+            a: 0,
+            w: "Give way to circulating traffic from the right, unless signs or markings say otherwise.",
+            s: "oep",
+          },
+          {
+            c: 1,
+            q: "Two vehicles stop at a four-way stop at exactly the same time. Who goes first?",
+            o: [
+              "The vehicle on the right",
+              "The vehicle on the left",
+              "The vehicle turning",
+              "Whoever flashes lights",
+            ],
+            a: 0,
+            w: "First to stop goes first. If two stop at the same time, the vehicle on the right has right of way.",
+            s: "indep4",
+          },
+          {
+            c: 1,
+            q: "Before you change direction, slow down or stop, you must:",
+            o: [
+              "Signal your intention and make sure the road is clear",
+              "Hoot twice",
+              "Switch on your hazard lights",
+              "Check your speedometer",
+            ],
+            a: 0,
+            w: "Always signal in good time and check it is safe before you act.",
+            s: "oep",
+          },
+          // Speed limits
+          {
+            c: 2,
+            q: "What is the general speed limit for a light motor vehicle in an urban area?",
+            o: ["60 km/h", "50 km/h", "80 km/h", "40 km/h"],
+            a: 0,
+            w: "The general urban limit is 60 km/h unless signs show otherwise.",
+            s: "herald_speed",
+          },
+          {
+            c: 2,
+            q: "What is the maximum speed for a light motor vehicle on a wide tar road outside town?",
+            o: ["120 km/h", "100 km/h", "80 km/h", "140 km/h"],
+            a: 0,
+            w: "Light vehicles may do up to 120 km/h on wide tar roads.",
+            s: "herald_speed",
+          },
+          {
+            c: 2,
+            q: "What is the maximum speed for a light motor vehicle on a road that is not wide tar?",
+            o: ["80 km/h", "60 km/h", "100 km/h", "120 km/h"],
+            a: 0,
+            w: "On other roads, such as narrow tar or gravel, the limit for light vehicles is 80 km/h.",
+            s: "herald_speed",
+          },
+          {
+            c: 2,
+            q: "A bus is on a wide tar road. Its maximum speed is:",
+            o: ["80 km/h", "100 km/h", "120 km/h", "60 km/h"],
+            a: 0,
+            w: "Public service and heavy vehicles are limited to 80 km/h on wide tar, even where a higher limit is posted.",
+            s: "herald_speed",
+          },
+          {
+            c: 2,
+            q: "A tractor's maximum speed on any road is:",
+            o: ["40 km/h", "60 km/h", "30 km/h", "80 km/h"],
+            a: 0,
+            w: "Tractors and construction vehicles are limited to 40 km/h everywhere.",
+            s: "herald_speed",
+          },
+          {
+            c: 2,
+            q: "A vehicle drawing more than one trailer may not exceed:",
+            o: ["40 km/h", "60 km/h", "80 km/h", "100 km/h"],
+            a: 0,
+            w: "Vehicles drawing more than one trailer share the 40 km/h limit.",
+            s: "herald_speed",
+          },
+          {
+            c: 2,
+            q: "A truck passes a 100 km/h sign on a wide tar road. How fast may it go?",
+            o: ["80 km/h", "100 km/h", "120 km/h", "90 km/h"],
+            a: 0,
+            w: "A heavy vehicle keeps its own 80 km/h maximum even when a sign allows more.",
+            s: "herald_speed",
+          },
+          // Overtaking & lanes
+          {
+            c: 3,
+            q: "In Zimbabwe you drive on the:",
+            o: [
+              "Left side of the road",
+              "Right side of the road",
+              "Centre of the road",
+              "Side with less traffic",
+            ],
+            a: 0,
+            w: "Zimbabwe drives on the left.",
+            s: "oep",
+          },
+          {
+            c: 3,
+            q: "On a two-way road, you normally overtake:",
+            o: [
+              "On the right",
+              "On the left",
+              "On either side",
+              "Only on the shoulder",
+            ],
+            a: 0,
+            w: "Overtake on the right, then return to the left when it is safe.",
+            s: "oep",
+          },
+          {
+            c: 3,
+            q: "When may you overtake on the left?",
+            o: [
+              "When the vehicle ahead is signalling a right turn and there is room",
+              "Whenever the left lane is empty",
+              "When the vehicle ahead is slow",
+              "Never",
+            ],
+            a: 0,
+            w: "Left-side overtaking is allowed when the vehicle ahead is turning right and there is enough room.",
+            s: "oep",
+          },
+          {
+            c: 3,
+            q: "Overtaking near the crest of a hill or a blind rise is:",
+            o: [
+              "Prohibited",
+              "Allowed if you hoot",
+              "Allowed below 60 km/h",
+              "Allowed for light vehicles",
+            ],
+            a: 0,
+            w: "You cannot see oncoming traffic, so overtaking there is prohibited.",
+            s: "oep",
+          },
+          {
+            c: 3,
+            q: "A vehicle has stopped at a pedestrian crossing. You must:",
+            o: [
+              "Not overtake it",
+              "Overtake it carefully on the right",
+              "Hoot and pass",
+              "Overtake on the left",
+            ],
+            a: 0,
+            w: "Never overtake a vehicle that is slowing or stopped for a pedestrian crossing. Someone may be crossing in front of it.",
+            s: "oep",
+          },
+          {
+            c: 3,
+            q: "Overtaking on a narrow bridge is:",
+            o: [
+              "Prohibited",
+              "Allowed for motorcycles",
+              "Allowed if no one is coming",
+              "Allowed in daylight",
+            ],
+            a: 0,
+            w: "There is no room to pass safely on a narrow bridge.",
+            s: "oep",
+          },
+          // Licensing & law
+          {
+            c: 4,
+            q: "How many questions are in the VID learner's licence test?",
+            o: ["25", "20", "30", "50"],
+            a: 0,
+            w: "The computerised test has 25 multiple-choice questions.",
+            s: "herald_8min",
+          },
+          {
+            c: 4,
+            q: "How many correct answers do you need to pass?",
+            o: ["22 out of 25", "20 out of 25", "18 out of 25", "25 out of 25"],
+            a: 0,
+            w: "You need at least 22 out of 25 (88%).",
+            s: "herald_test",
+          },
+          {
+            c: 4,
+            q: "How long is a learner's licence valid?",
+            o: [
+              "12 months from the date of issue",
+              "6 months",
+              "18 months",
+              "24 months",
+            ],
+            a: 0,
+            w: "Under SI 119 of 2023, a learner's licence is valid for 12 months from issue.",
+            s: "si119",
+          },
+          {
+            c: 4,
+            q: "What is the minimum age for any learner's licence?",
+            o: ["16 years", "17 years", "18 years", "15 years"],
+            a: 0,
+            w: "No learner's licence may be issued to anyone under 16, for any class of vehicle.",
+            s: "si119",
+          },
+          {
+            c: 4,
+            q: "What is the legal blood alcohol limit for an ordinary driver?",
+            o: [
+              "80 mg per 100 ml of blood (0.08%)",
+              "50 mg per 100 ml (0.05%)",
+              "20 mg per 100 ml (0.02%)",
+              "Zero",
+            ],
+            a: 0,
+            w: "The legal limit for ordinary motorists is 80 mg of alcohol per 100 ml of blood.",
+            s: "bac",
+          },
+          {
+            c: 4,
+            q: "How many warning (breakdown) triangles must a car carry?",
+            o: [
+              "Two, plus two more for a towed trailer",
+              "One",
+              "Three",
+              "None, they are optional",
+            ],
+            a: 0,
+            w: "Two reflective triangles per vehicle, and another two for any trailer or caravan towed.",
+            s: "tri",
+          },
+          {
+            c: 4,
+            q: "Which of these must a vehicle carry under SI 129 of 2015?",
+            o: [
+              "Spare wheel, reflective triangles, tool kit and fire extinguisher",
+              "Only a spare wheel",
+              "A first-aid kit only",
+              "Jumper cables and a tow rope",
+            ],
+            a: 0,
+            w: "SI 129 of 2015 makes a spare wheel, reflective triangles, a tool kit and a fire extinguisher mandatory.",
+            s: "si129",
+          },
+          {
+            c: 4,
+            q: "Zimbabwe's road signs follow which standard?",
+            o: [
+              "The SADC Road Traffic Signs Manual",
+              "The UK Highway Code",
+              "The US MUTCD",
+              "Each city's own design",
+            ],
+            a: 0,
+            w: "SI 41 of 2016 made the SADC Road Traffic Signs Manual part of Zimbabwean law.",
+            s: "sadc",
+          },
+          // Car diagrams
+          {
+            c: 5,
+            dg: "cross3",
+            q: "Uncontrolled crossroads. All three cars are going straight on. Which car moves last?",
+            o: ["Car A", "Car B", "Car C", "They all go together"],
+            a: 0,
+            w: "Each driver gives way to the right. C has nobody on its right, so C goes first. B gives way to C, then goes. A gives way to B, so A goes last.",
+            s: "oep",
+          },
+          {
+            c: 5,
+            dg: "cross3",
+            q: "Same crossroads, no signs. Which car moves first?",
+            o: ["Car C", "Car A", "Car B", "Car A and Car C together"],
+            a: 0,
+            w: "C has no vehicle on its right, so C has right of way and goes first.",
+            s: "oep",
+          },
+          {
+            c: 5,
+            dg: "four2",
+            q: "Four-way stop. Cars A and B stopped at the same moment. Who goes first?",
+            o: [
+              "Car B",
+              "Car A",
+              "Whichever is bigger",
+              "Neither, wait for a third car",
+            ],
+            a: 0,
+            w: "When two vehicles stop together, the vehicle on the right goes first. B is on A's right.",
+            s: "indep4",
+          },
+          {
+            c: 5,
+            dg: "tee2",
+            q: "Uncontrolled T-junction. Car A wants to turn right. Who has right of way?",
+            o: [
+              "Car B",
+              "Car A",
+              "Whoever arrived first",
+              "Car A, because it is turning",
+            ],
+            a: 0,
+            w: "A is on the terminating road and must give way to B on the through road.",
+            s: "oep",
+          },
+        ];
+
+        /* ---------- Storage ---------- */
+        const store = {
+          get(k, d) {
+            try {
+              const v = JSON.parse(localStorage.getItem(k));
+              return v ?? d;
+            } catch (e) {
+              return d;
+            }
+          },
+          set(k, v) {
+            try {
+              localStorage.setItem(k, JSON.stringify(v));
+            } catch (e) {}
+          },
+        };
+
+        /* ---------- Map picture ---------- */
+        const flagFill = (id) =>
+          `<defs><clipPath id="${id}"><path d="${ZIM}"/></clipPath></defs><g clip-path="url(#${id})">${[C.g, C.y, C.r, C.k, C.r, C.y, C.g].map((c, i) => `<rect x="-5" y="${(i * 180) / 7 - 1}" width="210" height="${180 / 7 + 2}" fill="${c}"/>`).join("")}</g>`;
+        document.getElementById("heroMap").innerHTML =
+          `<svg viewBox="-12 -12 224 214" role="img" aria-label="Map of Zimbabwe in the colours of the national flag, showing the Bulawayo to Harare highway with road signs">
+ <ellipse cx="100" cy="192" rx="92" ry="7" fill="#000" opacity=".08"/>
+ <path d="${ZIM}" fill="#000" opacity=".12" transform="translate(4 5)"/>
+ ${flagFill("zc")}
+ <path d="${ZIM}" fill="none" stroke="${C.k}" stroke-width="1.6" stroke-linejoin="round"/>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M17.6 60.1 L86.5 119.2 M148.7 57.5 L189.4 87.7" stroke="#2a2a2a" stroke-width="5"/>
+  <path d="M86.5 119.2 L117.7 100.5 L117.5 86.6 L125.8 65.4 L148.7 57.5" stroke="#2a2a2a" stroke-width="8"/>
+  <path d="M86.5 119.2 L117.7 100.5 L117.5 86.6 L125.8 65.4 L148.7 57.5" stroke="#fff" stroke-width="1.3" stroke-dasharray="4 3.5"/>
+ </g>
+ <g transform="translate(97 84)"><rect x="5.5" y="18" width="2.5" height="20" fill="#444"/><g transform="scale(.135)">${SV.s120.replace(/<\/?svg[^>]*>/g, "")}</g></g>
+ <g transform="translate(127 26)"><rect x="6.5" y="16" width="2.5" height="20" fill="#444"/><g transform="scale(.16)">${SV.roundabout.replace(/<\/?svg[^>]*>/g, "")}</g></g>
+ <g transform="translate(38 66)"><rect x="5.5" y="18" width="2.5" height="20" fill="#444"/><g transform="scale(.135)">${SV.stop.replace(/<\/?svg[^>]*>/g, "")}</g></g>
+ ${[
+   ["Harare", 148.7, 57.5, 7, -6, "start"],
+   ["Bulawayo", 86.5, 119.2, -6, 10, "end"],
+ ]
+   .map(
+     ([n, x, y, dx, dy, a]) =>
+       `<circle cx="${x}" cy="${y}" r="4.5" fill="#fff" stroke="${C.k}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="1.8" fill="${C.r}"/><text x="${x + dx}" y="${y + dy}" text-anchor="${a}" font-family="Overpass,Arial" font-weight="900" font-size="9" fill="#fff" stroke="${C.k}" stroke-width="2.4" paint-order="stroke">${n}</text>`,
+   )
+   .join("")}
+</svg>`;
+        document.getElementById("footMap").innerHTML =
+          `<svg viewBox="0 0 200 180" aria-hidden="true">${flagFill("zf")}</svg>`;
+
+        /* ---------- Home features ---------- */
+        const FEAT = [
+          [
+            "s60",
+            "Mock tests",
+            "25 random questions, 8-minute timer and the 22/25 pass mark, marked the moment you finish.",
+          ],
+          [
+            "crossroads",
+            "Car diagrams",
+            "Right-of-way puzzles at crossroads, T-junctions and four-way stops, the questions people fail most.",
+          ],
+          [
+            "stop",
+            "SADC road signs",
+            "Warning, regulatory and information signs drawn to the SADC standard Zimbabwe uses.",
+          ],
+          [
+            "roundabout",
+            "Rules of the road",
+            "Speed limits, overtaking, licensing and vehicle equipment in short lessons.",
+          ],
+          [
+            "parking",
+            "Flashcards",
+            "Quick revision for the taxi rank, the queue at VID or the walk to work.",
+          ],
+          [
+            "signals",
+            "Readiness score",
+            "Your recent mock results and your weakest topic, so you know when to book.",
+          ],
+        ];
+        document.getElementById("features").innerHTML = FEAT.map(
+          (f) =>
+            `<div class="card"><div class="ic">${SV[f[0]]}</div><h3>${f[1]}</h3><p style="margin:0">${f[2]}</p></div>`,
+        ).join("");
+
+        /* ---------- Signs view ---------- */
+        const sCats = [
+          "All",
+          "Regulatory",
+          "Warning",
+          "Information",
+          "Traffic signals",
+        ];
+        let sCat = "All";
+        const drawSigns = () => {
+          document.getElementById("signTabs").innerHTML = sCats
+            .map(
+              (c) =>
+                `<button aria-pressed="${c === sCat}" data-sc="${c}">${c}</button>`,
+            )
+            .join("");
+          document.getElementById("signGrid").innerHTML = SIGNLIB.filter(
+            (s) => sCat === "All" || s.cat === sCat,
+          )
+            .map(
+              (s) =>
+                `<div class="sign">${SV[s.k]}<b>${s.n}</b><small>${s.m}</small></div>`,
+            )
+            .join("");
+        };
+        document.getElementById("signTabs").addEventListener("click", (e) => {
+          const b = e.target.closest("[data-sc]");
+          if (b) {
+            sCat = b.dataset.sc;
+            drawSigns();
+          }
+        });
+        drawSigns();
+
+        /* ---------- Rules view ---------- */
+        const LESSONS = [
+          {
+            t: "Keep left, overtake right",
+            b: [
+              "Zimbabwe drives on the left.",
+              "Overtake on the right on two-way roads, then move back left when safe.",
+              "You may pass on the left only when the vehicle ahead signals a right turn and there is room, or on a multi-lane one-way road where the left lane is moving faster.",
+              "Never overtake on a blind rise, a hill crest, a narrow bridge, or a vehicle stopped for a pedestrian crossing.",
+            ],
+            s: ["oep"],
+          },
+          {
+            t: "Right of way",
+            b: [
+              "Uncontrolled crossroads: give way to traffic from your right.",
+              "T-junction: the road that ends gives way to the through road.",
+              "Roundabout: give way to traffic already circulating from your right.",
+              "Four-way stop: everyone stops. First to stop goes first. If two stop together, the vehicle on the right goes.",
+            ],
+            s: ["oep", "fourway", "indep4"],
+          },
+          {
+            t: "Signs by shape and colour",
+            b: [
+              "Red-bordered triangle: danger warning.",
+              "Red ring circle: regulatory (prohibition or limit). Red octagon: stop. Inverted triangle: yield.",
+              "Blue or green rectangle: information and direction.",
+              "Robots: red, then green, then amber, then red again.",
+              "The upgraded Highway Code brought in SADC signs and markings, the four-way stop and signs such as minimum speed and no hitchhiking.",
+            ],
+            s: ["sadc", "newcode"],
+          },
+        ];
+        const SPEEDS = [
+          ["Light vehicle, urban (general)", "60 km/h"],
+          ["Light vehicle, wide tar road", "120 km/h"],
+          ["Light vehicle, other roads", "80 km/h"],
+          ["Bus or heavy vehicle, wide tar", "80 km/h"],
+          ["Bus or heavy vehicle, other roads", "60 km/h"],
+          ["Tractor, construction vehicle, more than one trailer", "40 km/h"],
+        ];
+        document.getElementById("lessons").innerHTML =
+          LESSONS.map(
+            (l) =>
+              `<div class="card lesson"><h3>${l.t}</h3><ul>${l.b.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="src" style="margin-top:10px">Source: ${l.s.map(srcLink).join("; ")}</p></div>`,
+          ).join("") +
+          `<div class="card lesson"><h3>Speed limits</h3><table><tbody>${SPEEDS.map((r) => `<tr><td>${r[0]}</td><td class="n">${r[1]}</td></tr>`).join("")}</tbody></table><p style="margin-top:10px">Wide tar means a tarred road with at least one lane in each direction. Speeding 50 km/h or more over the limit means a court appearance, not a spot fine.</p><p class="src">Source: ${srcLink("herald_speed")}; ${srcLink("wiki_speed")}</p></div>` +
+          `<div class="card lesson"><h3>Your learner's licence</h3><ul><li>Test: 25 multiple-choice questions on a computer at a VID depot, eight minutes, pass mark 22.</li><li>Minimum age is 16 for any class. Some vehicle codes need you to be older.</li><li>Valid for 12 months from the day it is issued.</li><li>Drive only with a licensed driver beside you, with L-plates front and rear.</li><li>Zimbabwe moved to SADC-style licence codes in 2023. Many people still say "Class 4" for light vehicles.</li></ul><p class="src" style="margin-top:10px">Source: ${srcLink("herald_8min")}; ${srcLink("herald_test")}; ${srcLink("si119")}; ${srcLink("oep")}</p></div>` +
+          `<div class="card lesson"><h3>Alcohol and equipment</h3><ul><li>Legal blood alcohol limit for ordinary drivers: 80 mg per 100 ml (0.08%).</li><li>Carry two reflective breakdown triangles, plus two more for a trailer or caravan.</li><li>Also mandatory: a spare wheel, a tool kit and a fire extinguisher.</li></ul><p class="src" style="margin-top:10px">Source: ${srcLink("bac")}; ${srcLink("tri")}; ${srcLink("si129")}</p></div>`;
+
+        /* ---------- Test engine ---------- */
+        const shuffle = (a) => {
+          a = a.slice();
+          for (let i = a.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [a[i], a[j]] = [a[j], a[i]];
+          }
+          return a;
+        };
+        const root = document.getElementById("testRoot");
+        let T = null,
+          tick = null;
+        const picker = () => {
+          clearInterval(tick);
+          T = null;
+          root.innerHTML = `<h2>Practice test</h2><p>Choose a full mock test or a quick drill on one topic.</p>
+  <div class="picker"><div class="card"><div class="ic">${SV.s60}</div><h3>Mock test</h3><p style="margin:0">25 random questions, 8 minutes, pass mark 22. Answers are revealed at the end, as at VID.</p><button class="btn" data-go="mock" style="margin-top:auto">Start mock test</button></div>
+  <div class="card"><div class="ic">${SV.crossroads}</div><h3>Topic drill</h3><p style="margin:0">Up to 10 questions on one topic, with the answer explained straight away.</p><div class="chips">${CATS.map((c, i) => `<button data-go="topic" data-cat="${i}">${c}</button>`).join("")}</div></div></div>`;
+        };
+        const start = (mode, cat) => {
+          const pool = mode === "mock" ? Q : Q.filter((q) => q.c === +cat);
+          const pick = shuffle(pool)
+            .slice(0, mode === "mock" ? 25 : 10)
+            .map((q) => ({ ...q, ord: shuffle([0, 1, 2, 3]) }));
+          T = {
+            mode,
+            cat,
+            qs: pick,
+            ans: Array(pick.length).fill(null),
+            i: 0,
+            left: 480,
+            done: false,
+          };
+          clearInterval(tick);
+          if (mode === "mock")
+            tick = setInterval(() => {
+              T.left--;
+              const el = document.getElementById("tm");
+              if (el) {
+                el.textContent = fmt(T.left);
+                el.classList.toggle("low", T.left <= 60);
+              }
+              if (T.left <= 0) finish();
+            }, 1000);
+          renderQ();
+        };
+        const fmt = (s) =>
+          `${Math.floor(s / 60)}:${String(Math.max(0, s % 60)).padStart(2, "0")}`;
+        const imgOf = (q) => (q.dg ? DG[q.dg] : q.img ? SV[q.img] : "");
+        const renderQ = () => {
+          const q = T.qs[T.i],
+            chosen = T.ans[T.i],
+            reveal = T.mode === "topic" && chosen !== null;
+          const opts = q.ord
+            .map((oi, n) => {
+              let cl = "";
+              if (reveal) {
+                if (oi === q.a) cl = "ok";
+                else if (oi === chosen) cl = "bad";
+              }
+              return `<button class="opt ${cl}" data-oi="${oi}" aria-pressed="${chosen === oi}" ${reveal ? "disabled" : ""}><i>${"ABCD"[n]}</i><span>${esc(q.o[oi])}</span></button>`;
+            })
+            .join("");
+          const dots =
+            T.mode === "mock"
+              ? `<aside><div class="card"><h3>Questions</h3><div class="dots">${T.qs.map((_, n) => `<button data-jump="${n}" class="${T.ans[n] !== null ? "done" : ""} ${n === T.i ? "cur" : ""}" aria-label="Question ${n + 1}">${n + 1}</button>`).join("")}</div><p class="src" style="margin:12px 0 0">${T.ans.filter((a) => a !== null).length} of ${T.qs.length} answered</p><button class="btn y" data-fin style="width:100%;margin-top:12px">Finish and mark</button></div></aside>`
+              : "";
+          root.innerHTML = `<div class="exam" style="${T.mode === "mock" ? "" : "grid-template-columns:minmax(0,760px)"}"><div class="qbox">
+   <div class="qtop"><span>${T.mode === "mock" ? "Mock test" : CATS[T.cat]} · Question ${T.i + 1} of ${T.qs.length}</span>${T.mode === "mock" ? `<span class="timer ${T.left <= 60 ? "low" : ""}" id="tm" aria-live="off">${fmt(T.left)}</span>` : ""}</div>
+   ${imgOf(q) ? `<div class="qimg">${imgOf(q)}</div>` : ""}
+   <div class="qtext">${esc(q.q)}</div><div class="opts">${opts}</div>
+   ${reveal ? `<div class="why"><b>${chosen === q.a ? "Correct." : "Not quite."}</b> ${esc(q.w)}<div class="src" style="margin-top:6px">Source: ${srcLink(q.s)}</div></div>` : ""}
+   <div class="qnav"><button class="btn alt" data-nav="-1" ${T.i === 0 ? "disabled" : ""}>Previous</button>${T.i < T.qs.length - 1 ? `<button class="btn" data-nav="1">Next</button>` : `<button class="btn y" data-fin>See results</button>`}</div>
+  </div>${dots}</div>`;
+        };
+        const finish = () => {
+          if (!T || T.done) return;
+          T.done = true;
+          clearInterval(tick);
+          const score = T.qs.reduce((s, q, n) => s + (T.ans[n] === q.a), 0),
+            tot = T.qs.length;
+          const passMark = T.mode === "mock" ? 22 : Math.ceil(tot * 0.88),
+            pass = score >= passMark;
+          const st = store.get("pp_stats", {});
+          T.qs.forEach((q, n) => {
+            const k = q.c;
+            st[k] = st[k] || [0, 0];
+            st[k][1]++;
+            if (T.ans[n] === q.a) st[k][0]++;
+          });
+          store.set("pp_stats", st);
+          if (T.mode === "mock") {
+            const h = store.get("pp_hist", []);
+            h.push({ d: Date.now(), s: score, t: tot });
+            store.set("pp_hist", h.slice(-30));
+          }
+          const days = store.get("pp_days", []);
+          const today = new Date().toISOString().slice(0, 10);
+          if (!days.includes(today)) {
+            days.push(today);
+            store.set("pp_days", days.slice(-60));
+          }
+          root.innerHTML = `<div class="card"><div class="result"><div class="big ${pass ? "pass" : "fail"}">${score}/${tot}</div><div><h2>${pass ? "Pass. Well done." : "Not yet. Keep going."}</h2><p>${T.mode === "mock" ? `The pass mark is 22 out of 25.${T.left <= 0 ? " Time ran out." : ""}` : `Aim for ${passMark} or more.`} Review your answers below, then try again.</p><div class="cta"><button class="btn" data-go="${T.mode}" data-cat="${T.cat ?? ""}">Try again</button><button class="btn alt" data-back>Choose another test</button></div></div></div></div>
+  <div class="review">${T.qs
+    .map((q, n) => {
+      const ok = T.ans[n] === q.a;
+      return `<div class="card" style="border-left:6px solid ${ok ? C.g : C.r}"><b>${n + 1}. ${esc(q.q)}</b>${q.dg ? `<div class="qimg" style="justify-content:flex-start">${DG[q.dg].replace("<svg", '<svg style="width:140px"')}</div>` : q.img ? `<div style="width:56px;margin:6px 0">${SV[q.img]}</div>` : ""}<div>${ok ? "✓" : "✗"} Your answer: ${T.ans[n] === null ? "<i>not answered</i>" : esc(q.o[T.ans[n]])}</div>${ok ? "" : `<div><b>Correct:</b> ${esc(q.o[q.a])}</div>`}<div class="src" style="margin-top:4px">${esc(q.w)} Source: ${srcLink(q.s)}</div></div>`;
+    })
+    .join("")}</div>`;
+          window.scrollTo({ top: 0 });
+        };
+        root.addEventListener("click", (e) => {
+          const g = e.target.closest("[data-go]");
+          if (g) {
+            start(g.dataset.go, g.dataset.cat);
+            return;
+          }
+          if (e.target.closest("[data-back]")) {
+            picker();
+            return;
+          }
+          if (!T) return;
+          const o = e.target.closest("[data-oi]");
+          if (o && !o.disabled) {
+            T.ans[T.i] = +o.dataset.oi;
+            renderQ();
+            return;
+          }
+          const nv = e.target.closest("[data-nav]");
+          if (nv) {
+            T.i = Math.min(T.qs.length - 1, Math.max(0, T.i + +nv.dataset.nav));
+            renderQ();
+            return;
+          }
+          const j = e.target.closest("[data-jump]");
+          if (j) {
+            T.i = +j.dataset.jump;
+            renderQ();
+            return;
+          }
+          if (e.target.closest("[data-fin]")) finish();
+        });
+
+        /* ---------- Flashcards ---------- */
+        const FC = {
+          "Road signs": SIGNLIB.map((s) => ({ f: SV[s.k], b: s.n, x: s.m })),
+          "Key facts": [
+            {
+              f: "Test format",
+              b: "25 questions, 8 minutes",
+              x: "Pass mark: 22 out of 25 (88%).",
+            },
+            {
+              f: "Learner's licence validity",
+              b: "12 months",
+              x: "From the date of issue (SI 119 of 2023).",
+            },
+            {
+              f: "Minimum learner age",
+              b: "16 years",
+              x: "For any class of vehicle.",
+            },
+            {
+              f: "Urban speed limit, light vehicle",
+              b: "60 km/h",
+              x: "Unless a sign shows otherwise.",
+            },
+            {
+              f: "Wide tar limit, light vehicle",
+              b: "120 km/h",
+              x: "80 km/h on other roads.",
+            },
+            {
+              f: "Bus or heavy vehicle, wide tar",
+              b: "80 km/h",
+              x: "60 km/h on other roads.",
+            },
+            {
+              f: "Tractor limit",
+              b: "40 km/h",
+              x: "Also vehicles drawing more than one trailer.",
+            },
+            {
+              f: "Blood alcohol limit",
+              b: "0.08%",
+              x: "80 mg per 100 ml of blood.",
+            },
+            {
+              f: "Uncontrolled crossroads",
+              b: "Give way to the right",
+              x: "No signs or robots? Yield to traffic from your right.",
+            },
+            {
+              f: "Four-way stop",
+              b: "First to stop, first to go",
+              x: "Arrive together? The vehicle on the right goes first.",
+            },
+            {
+              f: "Breakdown triangles",
+              b: "Two",
+              x: "Plus two more for a trailer or caravan.",
+            },
+          ],
+        };
+        let fcSet = "Road signs",
+          fcI = 0;
+        const fcEl = document.getElementById("fc");
+        const drawFC = () => {
+          const set = FC[fcSet],
+            c = set[fcI];
+          document.getElementById("fcTabs").innerHTML = Object.keys(FC)
+            .map(
+              (k) =>
+                `<button aria-pressed="${k === fcSet}" data-fs="${k}">${k}</button>`,
+            )
+            .join("");
+          fcEl.classList.remove("flip");
+          document.getElementById("fcF").innerHTML = c.f.startsWith("<svg")
+            ? c.f +
+              '<small style="margin-top:10px;font-weight:400">What does this sign mean?</small>'
+            : esc(c.f);
+          document.getElementById("fcB").innerHTML =
+            `<span style="font-size:24px;font-weight:900">${esc(c.b)}</span><small>${esc(c.x)}</small>`;
+          document.getElementById("fcCount").textContent =
+            `${fcI + 1} / ${set.length}`;
+        };
+        fcEl.addEventListener("click", () => fcEl.classList.toggle("flip"));
+        document.getElementById("fcNext").addEventListener("click", () => {
+          fcI = (fcI + 1) % FC[fcSet].length;
+          drawFC();
+        });
+        document.getElementById("fcPrev").addEventListener("click", () => {
+          fcI = (fcI - 1 + FC[fcSet].length) % FC[fcSet].length;
+          drawFC();
+        });
+        document.getElementById("fcTabs").addEventListener("click", (e) => {
+          const b = e.target.closest("[data-fs]");
+          if (b) {
+            fcSet = b.dataset.fs;
+            fcI = 0;
+            drawFC();
+          }
+        });
+        document.addEventListener("keydown", (e) => {
+          if (location.hash !== "#flashcards") return;
+          if (e.key === "ArrowRight") document.getElementById("fcNext").click();
+          if (e.key === "ArrowLeft") document.getElementById("fcPrev").click();
+        });
+        drawFC();
+
+        /* ---------- Progress ---------- */
+        const drawProg = () => {
+          const h = store.get("pp_hist", []),
+            st = store.get("pp_stats", {}),
+            days = store.get("pp_days", []);
+          const last = h.slice(-5),
+            ready = last.length
+              ? Math.round(
+                  (last.reduce((a, x) => a + x.s / x.t, 0) / last.length) * 100,
+                )
+              : null;
+          const passes = h.filter((x) => x.s >= 22).length;
+          let streak = 0;
+          {
+            let d = new Date();
+            for (;;) {
+              const k = d.toISOString().slice(0, 10);
+              if (days.includes(k)) {
+                streak++;
+                d.setDate(d.getDate() - 1);
+              } else break;
+            }
+          }
+          const rows = CATS.map((c, i) => {
+            const v = st[i] || [0, 0];
+            return {
+              c,
+              p: v[1] ? Math.round((v[0] / v[1]) * 100) : null,
+              n: v[1],
+            };
+          });
+          const weak = rows
+            .filter((r) => r.p !== null)
+            .sort((a, b) => a.p - b.p)[0];
+          document.getElementById("progRoot").innerHTML =
+            `<h2>My progress</h2><p>Saved on this device only. Clearing your browser data resets it.</p>
+  <div class="prog"><div class="card"><h3>Readiness</h3><div class="big ${ready === null ? "" : ready >= 88 ? "pass" : "fail"}" style="font-size:64px">${ready === null ? "–" : ready + "%"}</div><p style="margin:6px 0 0">${ready === null ? "Sit a mock test to get your score." : `Average of your last ${last.length} mock test${last.length > 1 ? "s" : ""}. The VID pass mark is 88%.`}</p></div>
+  <div class="card"><h3>So far</h3><p style="margin:0"><b>${h.length}</b> mock tests sat<br><b>${passes}</b> passed<br><b>${streak}</b> day study streak</p>${weak ? `<p style="margin:10px 0 0">Weakest topic: <b>${weak.c}</b></p><button class="btn" style="margin-top:10px" data-drill="${CATS.indexOf(weak.c)}">Drill ${weak.c}</button>` : ""}</div>
+  <div class="card"><h3>By topic</h3>${rows.map((r) => `<div class="row"><span>${r.c}</span><div class="meter"><span style="width:${r.p ?? 0}%"></span></div><b style="text-align:right">${r.p === null ? "–" : r.p + "%"}</b></div>`).join("")}</div></div>
+  ${
+    h.length
+      ? `<div class="card" style="margin-top:18px"><h3>Recent mock tests</h3><table><tbody>${h
+          .slice(-8)
+          .reverse()
+          .map(
+            (x) =>
+              `<tr><td>${new Date(x.d).toLocaleDateString()}</td><td class="n" style="color:${x.s >= 22 ? C.g : C.r}">${x.s}/${x.t}</td></tr>`,
+          )
+          .join("")}</tbody></table></div>`
+      : ""
+  }`;
+        };
+        document.getElementById("progRoot").addEventListener("click", (e) => {
+          const b = e.target.closest("[data-drill]");
+          if (b) {
+            location.hash = "test";
+            start("topic", b.dataset.drill);
+          }
+        });
+
+        /* ---------- Sources & routing ---------- */
+        document.getElementById("srcList").innerHTML = [
+          "sadc",
+          "newcode",
+          "herald_speed",
+          "herald_test",
+          "si119",
+          "bac",
+          "si129",
+        ]
+          .map((k) => `<li>${srcLink(k)}</li>`)
+          .join("");
+        const views = [
+          "home",
+          "signs",
+          "rules",
+          "test",
+          "flashcards",
+          "progress",
+        ];
+        let pendingStart = null;
+        document.querySelectorAll("[data-start]").forEach((a) =>
+          a.addEventListener("click", () => {
+            pendingStart = a.dataset.start;
+          }),
+        );
+        const route = () => {
+          const v = views.includes(location.hash.slice(1))
+            ? location.hash.slice(1)
+            : "home";
+          views.forEach((x) =>
+            document.getElementById("v-" + x).classList.toggle("on", x === v),
+          );
+          document
+            .querySelectorAll("#nav a")
+            .forEach((a) =>
+              a.toggleAttribute(
+                "aria-current",
+                a.getAttribute("href") === "#" + v,
+              ),
+            );
+          if (v === "test") {
+            if (pendingStart) {
+              start(pendingStart);
+              pendingStart = null;
+            } else if (!T || T.done) picker();
+          }
+          if (v === "progress") drawProg();
+          window.scrollTo({ top: 0 });
+        };
+        addEventListener("hashchange", route);
+        route();
+      }
+    </script>
+  </body>
+</html>
