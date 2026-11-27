@@ -93,4 +93,4 @@ Found a wrong answer, an outdated rule or a typo? Open an issue with the test nu
 
 ---
 
-Built in Harare 🇿🇼
+Built in by Karen Rumbie 🇿🇼
