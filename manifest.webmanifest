@@ -1,0 +1,15 @@
+{
+  "name": "Pass Your Provisional - Zimbabwe",
+  "short_name": "Provisional",
+  "description": "Free practice for the Zimbabwe VID provisional (learner's licence) test.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f7a3a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

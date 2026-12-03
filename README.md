@@ -27,31 +27,34 @@ Studying for the provisional shouldn't feel like a second test. Pass Your Provis
 
 ## Quick start
 
-There's nothing to build or install. The whole site is a single file.
+There's nothing to build or install. It's plain HTML, CSS and JavaScript.
 
 ```bash
 git clone https://github.com/<your-username>/provisional.git
 cd provi-pass
-open index.html        # macOS
-start index.html       # Windows
-xdg-open index.html    # Linux
+python3 -m http.server 8000   # then open http://localhost:8000
 ```
+
+Opening `index.html` directly also works, but offline mode only switches on when the site is served over `http(s)`.
 
 ## Deploy free on GitHub Pages
 
-1. Push `index.html` to the root of your repo's `main` branch.
+1. Push all the files (`index.html`, `styles.css`, `sw.js`, `manifest.webmanifest`, `fonts/`, `icons/`) to the root of your repo's `main` branch.
 2. Go to **Settings → Pages**.
 3. Under **Source**, choose **Deploy from a branch**, then `main` and `/ (root)`.
 4. Save. The site goes live at `https://<your-username>.github.io/provisional/` within a minute or two.
 
-Netlify Drop and Cloudflare Pages also work: drag the file in and you're done.
+Netlify Drop and Cloudflare Pages also work: drag the folder in and you're done.
+
+**After changing any file**, bump `VERSION` in `sw.js` (for example `v1` → `v2`). Otherwise people who installed the app keep seeing the old cached copy.
 
 ## How it's built
 
-- **One self-contained `index.html`** (about 670 KB): HTML, CSS and vanilla JavaScript, with no framework and no build step
+- **Plain files, no build step:** `index.html` (markup and vanilla JavaScript) and `styles.css`, with no framework
 - **Images** are embedded as WebP data URIs, so it never makes a broken request
 - **Map** is Zimbabwe's outline from Natural Earth (`world-atlas` 50m, ISO 716), filled with the seven flag stripes
-- **Font** is [Overpass](https://fonts.google.com/specimen/Overpass), a typeface modelled on highway-sign lettering
+- **Font** is [Overpass](https://github.com/RedHatOfficial/Overpass), a typeface modelled on highway-sign lettering. It's self-hosted in `fonts/` (SIL Open Font License), so visitors' browsers never contact Google or any other third party
+- **Offline and installable:** `sw.js` caches every file on the first visit, and `manifest.webmanifest` lets learners add it to their home screen. After that it opens with no data
 - **Progress** is saved in `localStorage` on the learner's device only. There's no backend, no accounts and no tracking
 - **Routing** uses hash links (`#signs`, `#rules`, `#test`, `#flashcards`, `#progress`) so every view can be bookmarked
 
@@ -84,7 +87,7 @@ Laws and fees change. Always check the current **Highway Code** from the Traffic
 - [ ] More questions, aiming toward the size of the official bank (1,000+)
 - [ ] An explanation for every answer, linked to the Highway Code section
 - [ ] Shona and Ndebele translations
-- [ ] Installable PWA (add to home screen)
+- [x] Installable PWA (add to home screen)
 - [ ] Driving school directory by city
 
 ## Contributing

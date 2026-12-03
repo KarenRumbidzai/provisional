@@ -13,722 +13,18 @@
       name="description"
       content="Free practice for the Zimbabwe VID provisional (learner's licence) test: mock tests, road signs, rules of the road and flashcards."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="theme-color" content="#0f7a3a" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Provisional" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="fonts/overpass-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
-    <style>
-      /* VOICE: confident, friendly study coach — clear like a road sign, warm like a Zim driving-school tutor
-   IDEA: the Highway Code booklet + the VID test hall, wearing the national flag
-   PICTURE: Zimbabwe's outline filled with the seven flag stripes, a road crossing it, SADC signs standing on it
-   COLOUR and TYPE: white ground, flag green dominant, gold support, red accent, black ink; Overpass (highway-sign lettering)
-   LAYOUT: sticky flag-striped header, hero poster, then app views (signs, rules, test, flashcards, progress) switched by hash */
-      :root {
-        color-scheme: light;
-        --bg: #fff;
-        --ink: #111;
-        --soft: #f4f6f1;
-        --line: #dfe3da;
-        --g: #0f7a3a;
-        --gd: #0a5a2a;
-        --y: #ffd200;
-        --r: #d21034;
-        --k: #111;
-        --mut: #5b6258;
-      }
-      * {
-        box-sizing: border-box;
-        min-width: 0;
-      }
-      html {
-        scroll-padding-top: 80px;
-      }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font:
-          16px/1.55 Overpass,
-          system-ui,
-          sans-serif;
-        overflow-x: clip;
-      }
-      h1,
-      h2,
-      h3 {
-        line-height: 1.08;
-        text-wrap: balance;
-        margin: 0 0 0.4em;
-      }
-      h1 {
-        font-size: clamp(34px, 5.2vw, 52px);
-        font-weight: 900;
-      }
-      h2 {
-        font-size: clamp(28px, 3.6vw, 38px);
-        font-weight: 900;
-      }
-      h3 {
-        font-size: 19px;
-        font-weight: 800;
-      }
-      p {
-        margin: 0 0 1em;
-        max-width: 68ch;
-      }
-      a {
-        color: var(--gd);
-      }
-      button {
-        font: inherit;
-        cursor: pointer;
-      }
-      :focus-visible {
-        outline: 3px solid var(--y);
-        outline-offset: 2px;
-      }
-      .stripes {
-        height: 8px;
-        background: linear-gradient(
-          var(--g) 0 14.28%,
-          var(--y) 0 28.56%,
-          var(--r) 0 42.84%,
-          var(--k) 0 57.12%,
-          var(--r) 0 71.4%,
-          var(--y) 0 85.68%,
-          var(--g) 0
-        );
-      }
-      header {
-        position: sticky;
-        top: 0;
-        z-index: 20;
-        background: #fff;
-        border-bottom: 1px solid var(--line);
-      }
-      .bar {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-        padding: 10px max(5vw, 16px);
-      }
-      .logo {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        font-weight: 900;
-        font-size: 21px;
-        text-decoration: none;
-        color: var(--ink);
-      }
-      .logo svg {
-        width: 34px;
-        height: 34px;
-      }
-      nav {
-        display: flex;
-        gap: 4px;
-        flex-wrap: wrap;
-        margin-left: auto;
-      }
-      nav a {
-        padding: 10px 12px;
-        border-radius: 8px;
-        text-decoration: none;
-        color: var(--ink);
-        font-weight: 600;
-      }
-      nav a[aria-current] {
-        background: var(--g);
-        color: #fff;
-      }
-      .band {
-        padding: clamp(28px, 4vw, 64px) max(5vw, 16px);
-      }
-      .wrap {
-        max-width: 1240px;
-        margin: 0 auto;
-      }
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        min-height: 48px;
-        padding: 0 22px;
-        border-radius: 10px;
-        border: 2px solid var(--g);
-        background: var(--g);
-        color: #fff;
-        font-weight: 800;
-        text-decoration: none;
-      }
-      .btn.alt {
-        background: #fff;
-        color: var(--gd);
-      }
-      .btn.y {
-        background: var(--y);
-        border-color: var(--y);
-        color: var(--k);
-      }
-      .hero {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-        gap: clamp(20px, 4vw, 56px);
-        align-items: center;
-      }
-      .hero .lead {
-        font-size: 18px;
-        color: #333;
-      }
-      .stats {
-        display: flex;
-        gap: 28px;
-        flex-wrap: wrap;
-        margin: 22px 0;
-      }
-      .stats b {
-        display: block;
-        font-size: 34px;
-        font-weight: 900;
-        color: var(--gd);
-        line-height: 1;
-      }
-      .stats span {
-        font-size: 14px;
-        color: var(--mut);
-      }
-      .cta {
-        display: flex;
-        gap: 12px;
-        flex-wrap: wrap;
-      }
-      .mapfig svg {
-        width: 100%;
-        height: auto;
-        display: block;
-      }
-      .notice {
-        font-size: 13px;
-        color: var(--mut);
-        margin-top: 14px;
-      }
-      .grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-        gap: 16px;
-      }
-      .card {
-        border: 1px solid var(--line);
-        border-radius: 14px;
-        padding: 20px;
-        background: #fff;
-      }
-      .card .ic {
-        width: 52px;
-        height: 52px;
-        margin-bottom: 10px;
-      }
-      .green {
-        background: var(--g);
-        color: #fff;
-      }
-      .green p,
-      .green h2 {
-        color: #fff;
-      }
-      .steps {
-        counter-reset: s;
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 18px;
-        padding: 0;
-        list-style: none;
-      }
-      .steps li {
-        counter-increment: s;
-        background: rgba(255, 255, 255, 0.1);
-        border-radius: 12px;
-        padding: 18px;
-      }
-      .steps li::before {
-        content: counter(s);
-        display: grid;
-        place-items: center;
-        width: 38px;
-        height: 38px;
-        border-radius: 50%;
-        background: var(--y);
-        color: var(--k);
-        font-weight: 900;
-        margin-bottom: 8px;
-      }
-      details {
-        border-bottom: 1px solid var(--line);
-        padding: 14px 0;
-      }
-      summary {
-        font-weight: 800;
-        cursor: pointer;
-        min-height: 28px;
-      }
-      .view {
-        display: none;
-      }
-      .view.on {
-        display: block;
-      }
-      .tabs {
-        display: flex;
-        gap: 8px;
-        flex-wrap: wrap;
-        margin: 10px 0 22px;
-      }
-      .tabs button {
-        min-height: 44px;
-        padding: 0 16px;
-        border-radius: 999px;
-        border: 1.5px solid var(--line);
-        background: #fff;
-        font-weight: 700;
-      }
-      .tabs button[aria-pressed="true"] {
-        background: var(--k);
-        color: #fff;
-        border-color: var(--k);
-      }
-      .signs {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-        gap: 14px;
-      }
-      .sign {
-        border: 1px solid var(--line);
-        border-radius: 14px;
-        padding: 14px;
-        text-align: center;
-        background: #fff;
-      }
-      .sign svg {
-        width: 110px;
-        height: 110px;
-        display: block;
-        margin: 0 auto 8px;
-      }
-      .sign b {
-        display: block;
-        font-size: 15px;
-      }
-      .sign small {
-        display: block;
-        color: var(--mut);
-        font-size: 13.5px;
-        line-height: 1.4;
-        margin-top: 4px;
-      }
-      .lessons {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
-        gap: 18px;
-      }
-      .lesson ul {
-        padding-left: 20px;
-        margin: 0;
-      }
-      .lesson li {
-        margin-bottom: 6px;
-      }
-      .src {
-        font-size: 13px;
-        color: var(--mut);
-      }
-      table {
-        border-collapse: collapse;
-        width: 100%;
-        font-size: 15px;
-      }
-      th,
-      td {
-        border-bottom: 1px solid var(--line);
-        padding: 8px 6px;
-        text-align: left;
-      }
-      td.n {
-        text-align: right;
-        white-space: nowrap;
-        font-weight: 800;
-      }
-      .picker {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-        gap: 18px;
-      }
-      .picker .card {
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-      }
-      .chips {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-      }
-      .chips button {
-        min-height: 44px;
-        padding: 0 14px;
-        border-radius: 10px;
-        border: 1.5px solid var(--g);
-        background: #fff;
-        color: var(--gd);
-        font-weight: 700;
-      }
-      .exam {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) 260px;
-        gap: 24px;
-        align-items: start;
-      }
-      .qbox {
-        border: 2px solid var(--k);
-        border-radius: 16px;
-        padding: clamp(16px, 3vw, 28px);
-        background: #fff;
-      }
-      .qtop {
-        display: flex;
-        justify-content: space-between;
-        gap: 10px;
-        flex-wrap: wrap;
-        font-weight: 800;
-        margin-bottom: 12px;
-      }
-      .timer {
-        font-variant-numeric: tabular-nums;
-        background: var(--k);
-        color: var(--y);
-        padding: 4px 12px;
-        border-radius: 8px;
-      }
-      .timer.low {
-        background: var(--r);
-        color: #fff;
-      }
-      .qimg {
-        display: flex;
-        justify-content: center;
-        margin: 6px 0 16px;
-      }
-      .qimg svg {
-        width: min(100%, 240px);
-        height: auto;
-      }
-      .qtext {
-        font-size: 20px;
-        font-weight: 800;
-        margin-bottom: 14px;
-      }
-      .opts {
-        display: grid;
-        gap: 10px;
-      }
-      .opt {
-        display: flex;
-        gap: 12px;
-        align-items: center;
-        text-align: left;
-        min-height: 52px;
-        padding: 10px 14px;
-        border: 2px solid var(--line);
-        border-radius: 12px;
-        background: #fff;
-        font-size: 16.5px;
-      }
-      .opt i {
-        flex: none;
-        display: grid;
-        place-items: center;
-        width: 30px;
-        height: 30px;
-        border-radius: 50%;
-        background: var(--soft);
-        font-style: normal;
-        font-weight: 900;
-      }
-      .opt:disabled {
-        color: inherit;
-        opacity: 1;
-        cursor: default;
-      }
-      .opt[aria-pressed="true"] {
-        border-color: var(--k);
-      }
-      .opt[aria-pressed="true"] i {
-        background: var(--k);
-        color: #fff;
-      }
-      .opt.ok {
-        border-color: var(--g);
-        background: #eaf6ee;
-      }
-      .opt.ok i {
-        background: var(--g);
-        color: #fff;
-      }
-      .opt.bad {
-        border-color: var(--r);
-        background: #fdecef;
-      }
-      .opt.bad i {
-        background: var(--r);
-        color: #fff;
-      }
-      .why {
-        margin-top: 14px;
-        padding: 12px 14px;
-        border-left: 5px solid var(--y);
-        background: #fffbe6;
-        border-radius: 6px;
-      }
-      .qnav {
-        display: flex;
-        gap: 10px;
-        justify-content: space-between;
-        margin-top: 18px;
-        flex-wrap: wrap;
-      }
-      .dots {
-        display: grid;
-        grid-template-columns: repeat(5, 1fr);
-        gap: 6px;
-      }
-      .dots button {
-        min-height: 40px;
-        border-radius: 8px;
-        border: 1.5px solid var(--line);
-        background: #fff;
-        font-weight: 800;
-      }
-      .dots button.done {
-        background: var(--soft);
-        border-color: #b8c2b0;
-      }
-      .dots button.cur {
-        border-color: var(--k);
-        border-width: 2.5px;
-      }
-      .dots button.ok {
-        background: var(--g);
-        color: #fff;
-        border-color: var(--g);
-      }
-      .dots button.bad {
-        background: var(--r);
-        color: #fff;
-        border-color: var(--r);
-      }
-      .result {
-        display: grid;
-        grid-template-columns: auto minmax(0, 1fr);
-        gap: 24px;
-        align-items: center;
-      }
-      .big {
-        font-size: clamp(56px, 9vw, 96px);
-        font-weight: 900;
-        line-height: 1;
-      }
-      .pass {
-        color: var(--g);
-      }
-      .fail {
-        color: var(--r);
-      }
-      .review {
-        margin-top: 24px;
-        display: grid;
-        gap: 12px;
-      }
-      .review .card {
-        padding: 14px 16px;
-      }
-      .meter {
-        height: 14px;
-        border-radius: 7px;
-        background: var(--soft);
-        overflow: hidden;
-      }
-      .meter span {
-        display: block;
-        height: 100%;
-        background: var(--g);
-      }
-      .flash {
-        perspective: 1200px;
-        max-width: 520px;
-        margin: 0 auto;
-      }
-      .fc {
-        position: relative;
-        height: 340px;
-        transition: transform 0.5s;
-        transform-style: preserve-3d;
-        cursor: pointer;
-        border: 0;
-        background: none;
-        width: 100%;
-        padding: 0;
-      }
-      .fc.flip {
-        transform: rotateY(180deg);
-      }
-      .face {
-        position: absolute;
-        inset: 0;
-        backface-visibility: hidden;
-        border: 2px solid var(--k);
-        border-radius: 18px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        padding: 24px;
-        text-align: center;
-        background: #fff;
-        font-size: 19px;
-        font-weight: 700;
-      }
-      .face svg {
-        width: 150px;
-        height: 150px;
-      }
-      .back {
-        transform: rotateY(180deg);
-        background: #f2f9f4;
-        border-color: var(--g);
-      }
-      .back small {
-        font-weight: 400;
-        font-size: 15px;
-        color: #333;
-        margin-top: 8px;
-      }
-      .fcnav {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-top: 16px;
-        gap: 10px;
-      }
-      .prog {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-        gap: 18px;
-      }
-      .row {
-        display: grid;
-        grid-template-columns: 9em minmax(0, 1fr) 3.5em;
-        gap: 10px;
-        align-items: center;
-        margin: 8px 0;
-        font-size: 15px;
-      }
-      footer {
-        background: var(--k);
-        color: #e9e9e9;
-        font-size: 14px;
-      }
-      footer a {
-        color: var(--y);
-      }
-      footer .proud {
-        margin: 6px 0 0;
-        font-size: 13px;
-        font-weight: 800;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--y);
-      }
-      footer .contact {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        margin-top: 12px;
-      }
-      footer .contact .btn {
-        min-height: 44px;
-        padding: 0 18px;
-      }
-      footer .btn.wa {
-        background: var(--g);
-        border-color: var(--g);
-        color: #fff;
-      }
-      footer .btn.ghost {
-        background: transparent;
-        border-color: #e9e9e9;
-        color: #e9e9e9;
-      }
-      footer .btn:hover,
-      footer .btn:focus-visible {
-        filter: brightness(1.1);
-        text-decoration: underline;
-      }
-      footer .contact-info {
-        margin: 8px 0 0;
-        font-size: 13px;
-        color: #bdbdbd;
-      }
-      footer .credit {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 6px 18px;
-        padding: 14px 16px;
-        border-top: 1px solid rgba(255, 255, 255, 0.15);
-        text-align: center;
-      }
-      footer .cols {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-        gap: 24px;
-      }
-      @media (max-width: 860px) {
-        .exam {
-          grid-template-columns: minmax(0, 1fr);
-        }
-        .hero {
-          grid-template-columns: minmax(0, 1fr);
-        }
-        .mapfig {
-          max-width: 520px;
-        }
-      }
-      @media (max-width: 600px) {
-        nav {
-          margin-left: 0;
-          width: 100%;
-        }
-        nav a {
-          padding: 8px 9px;
-          font-size: 15px;
-        }
-        .result {
-          grid-template-columns: minmax(0, 1fr);
-        }
-        .row {
-          grid-template-columns: 7em minmax(0, 1fr) 3em;
-        }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .fc {
-          transition: none;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header>
@@ -991,27 +287,53 @@
               Found an error? Tell us so we can fix it.
             </p>
             <div class="contact">
-              <a class="btn y" href="tel:+263774974660" aria-label="Call us on +263 77 497 4660">Call us</a>
-              <a class="btn wa" href="https://wa.me/263774974660" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">WhatsApp</a>
-              <a class="btn ghost" href="mailto:rmufandaedza@gmail.com?subject=Pass%20Your%20Provisional%20feedback" aria-label="Email rmufandaedza@gmail.com">Email us</a>
+              <a
+                class="btn y"
+                href="tel:+263774974660"
+                aria-label="Call us on +263 77 497 4660"
+                >Call us</a
+              >
+              <a
+                class="btn wa"
+                href="https://wa.me/263774974660"
+                target="_blank"
+                rel="noopener"
+                aria-label="Message us on WhatsApp"
+                >WhatsApp</a
+              >
+              <a
+                class="btn ghost"
+                href="mailto:rmufandaedza@gmail.com?subject=Pass%20Your%20Provisional%20feedback"
+                aria-label="Email rmufandaedza@gmail.com"
+                >Email us</a
+              >
             </div>
-            <p class="contact-info">+263 77 497 4660 &middot; rmufandaedza@gmail.com</p>
+            <p class="contact-info">
+              <a class="p-2" href="tel:+263774974660">+263 77 497 4660</a> |
+              <a class="p-2" href="mailto:rmufandaedza@gmail.com"
+                >rmufandaedza@gmail.com</a
+              >
+            </p>
           </div>
         </div>
       </div>
       <div class="credit">
-        Designed and developed by
-        <a href="https://github.com/KarenRumbidzai/">Karen Rumbie</a>
+        <span class="byline">
+          Designed and developed by
+          <a href="https://github.com/KarenRumbidzai/">Karen Rumbie</a>
+        </span>
         <span class="follow">
           Follow me:
           <a
+            class="p-2"
             href="https://www.linkedin.com/in/karenrumbie/"
             target="_blank"
             rel="noopener"
             >LinkedIn</a
           >
-          &middot;
+          |
           <a
+            class="p-2"
             href="https://karenrumbidzai.github.io/"
             target="_blank"
             rel="noopener"
@@ -2463,6 +1785,11 @@
         };
         addEventListener("hashchange", route);
         route();
+      }
+
+      /* ---------- Offline (service worker) ---------- */
+      if ("serviceWorker" in navigator && location.protocol !== "file:") {
+        navigator.serviceWorker.register("sw.js").catch(() => {});
       }
     </script>
   </body>
