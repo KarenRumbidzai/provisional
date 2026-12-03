@@ -84,8 +84,31 @@
               <div class="cta">
                 <a class="btn" href="#test" data-start="mock"
                   >Start a mock test</a
-                ><a class="btn alt" href="#signs">Learn road signs</a>
+                ><a class="btn alt" href="#signs">Learn road signs</a
+                ><button class="btn y" id="installBtn" type="button" hidden>
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                    <rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" />
+                    <path d="M12 8v7M8.5 11.5h7" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                  Add to home screen
+                </button>
               </div>
+              <dialog id="installHelp" aria-labelledby="installHelpTitle">
+                <h2 id="installHelpTitle">Add to your home screen</h2>
+                <ol>
+                  <li>
+                    Tap the <b>Share</b> button
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-label="Share icon">
+                      <path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M7 10H5v11h14V10h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                    </svg>
+                    in your browser's toolbar.
+                  </li>
+                  <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
+                </ol>
+                <p>The app then opens from your home screen and works without data.</p>
+                <form method="dialog"><button class="btn">Got it</button></form>
+              </dialog>
               <p class="notice">
                 Independent study aid. Not affiliated with the VID, the Traffic
                 Safety Council of Zimbabwe or the Ministry of Transport.
@@ -1786,6 +1809,43 @@
         addEventListener("hashchange", route);
         route();
       }
+
+      /* ---------- Add to home screen (phones only, hidden once installed) ---------- */
+      (() => {
+        const installed =
+          matchMedia("(display-mode: standalone)").matches ||
+          navigator.standalone === true;
+        const phone = matchMedia("(pointer: coarse)").matches;
+        if (installed || !phone) return;
+
+        const btn = document.getElementById("installBtn");
+        const help = document.getElementById("installHelp");
+        const isIOS =
+          /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+          (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+        let prompt = null;
+
+        // Android Chrome, Edge, Samsung Internet: use the browser's own install prompt.
+        addEventListener("beforeinstallprompt", (e) => {
+          e.preventDefault();
+          prompt = e;
+          btn.hidden = false;
+        });
+        // iPhone and iPad have no install prompt, so show the steps instead.
+        if (isIOS) btn.hidden = false;
+
+        btn.addEventListener("click", async () => {
+          if (prompt) {
+            prompt.prompt();
+            await prompt.userChoice;
+            prompt = null;
+            btn.hidden = true;
+          } else {
+            help.showModal();
+          }
+        });
+        addEventListener("appinstalled", () => (btn.hidden = true));
+      })();
 
       /* ---------- Offline (service worker) ---------- */
       if ("serviceWorker" in navigator && location.protocol !== "file:") {

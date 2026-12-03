@@ -190,6 +190,41 @@ nav a[aria-current] {
   gap: 12px;
   flex-wrap: wrap;
 }
+.btn[hidden] {
+  display: none;
+}
+#installHelp {
+  max-width: min(420px, calc(100vw - 32px));
+  padding: 22px 22px 18px;
+  border: 0;
+  border-top: 6px solid var(--g);
+  border-radius: 14px;
+  color: var(--ink);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.3);
+}
+#installHelp::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+#installHelp h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+#installHelp ol {
+  margin: 0 0 12px;
+  padding-left: 22px;
+  line-height: 1.7;
+}
+#installHelp svg {
+  vertical-align: -5px;
+  color: var(--g);
+}
+#installHelp p {
+  margin: 0 0 16px;
+  color: var(--mut);
+}
+#installHelp .btn {
+  width: 100%;
+}
 .mapfig svg {
   width: 100%;
   height: auto;

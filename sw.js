@@ -1,7 +1,7 @@
 /* Offline support. Every file the app needs is cached on first visit,
    then served from the cache so the app opens with no data.
    When you change any file, bump VERSION so returning users get the update. */
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = `provisional-${VERSION}`;
 const FILES = [
   "./",
